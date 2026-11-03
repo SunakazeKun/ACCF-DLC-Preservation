@@ -67,7 +67,7 @@ During the preservation process, a couple uncertainties have been identified:
 |  39   | Egg TV           |        ❌         |        ❌        |        ❌         |        ❌         |        ❌        |
 |  40   | Sweets player    |        ❌         |        ❌        |        ❌         |        ❌         |        ❌        |
 |  41   | Gracie dresser   |        ❌         |       ✔️        |        ❌         |        ❌         |        ❌        |
-|  42   | Creepy coffin    |        🚧        |       ✔️        |        ❌         |        ❌         |        ❌        |
+|  42   | Creepy coffin    |        ✔️        |       ✔️        |        ✔️        |        ✔️        |       ✔️        |
 |  43   | Creepy bat stone |        ✔️        |       ✔️        |        ❌         |        ❌         |        ❌        |
 |  44   | Creepy skeleton  |        ✔️        |       ✔️        |        ❌         |        ❌         |       ✔️        |
 |  45   | Creepy crystal   |        ✔️        |       ✔️        |        ✔️        |        ✔️        |       ✔️        |
@@ -124,7 +124,7 @@ During the preservation process, a couple uncertainties have been identified:
 |  42   | Pavé clock       |        ✔️        |        ❌         |        ❌        |
 |  43   | Egg TV           |        ✔️        |        ❌         |        ❌        |
 |  44   | Sweets player    |        ✔️        |        ✔️        |       ✔️        |
-|  45   | Gracie dresser   |        ✔️        |        ❌         |        ❌        |
+|  45   | Gracie dresser   |        ✔️        |        ✔️        |       ✔️        |
 |  46   | Creepy coffin    |        🚧        |        ❌         |        ❌        |
 |  47   | Creepy bat stone |        🚧        |        ❌         |        ❌        |
 |  48   | Creepy skeleton  |        ✔️        |        ❌         |        ❌        |
@@ -183,7 +183,7 @@ During the preservation process, a couple uncertainties have been identified:
 |   ?   | Egg TV           |         ❌         |
 |   ?   | Sweets player    |         ❌         |
 |   ?   | Gracie dresser   |         ❌         |
-|   ?   | Creepy coffin    |         ❌         |
+|  44   | Creepy coffin    |        ✔️         |
 |   ?   | Creepy bat stone |         ❌         |
 |   ?   | Creepy skeleton  |         ❌         |
 |   ?   | Creepy crystal   |         ❌         |
@@ -230,7 +230,7 @@ During the preservation process, a couple uncertainties have been identified:
 |  29   | Egg TV           |        ❌        |
 |  30   | Sweets player    |        ❌        |
 |  31   | Gracie dresser   |        ❌        |
-|  32   | Creepy coffin    |        ❌        |
+|  32   | Creepy coffin    |       ✔️        |
 |  33   | Creepy bat stone |        ❌        |
 |  34   | Creepy skeleton  |        ❌        |
 |  35   | Creepy crystal   |        ❌        |
