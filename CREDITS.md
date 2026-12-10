@@ -10,6 +10,7 @@ individuals helped in making these restorations possible.
 - emilyosaurus
 - Fewffwa
 - Joons Choi
+- Juanan
 - Komojo
 - LilyBloomVee
 - Mike7493

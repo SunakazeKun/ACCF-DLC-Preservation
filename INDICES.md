@@ -31,7 +31,7 @@ and marked in parentheses.
 |  13   | (Dalmatian model)  | Election poster    |       | (Festive wreath)           |
 |  14   | (Wii locker)       | (Anniversary cake) |       | (Golden bed)               |
 |  15   | (Anniversary cake) | (Shopping cart)    |       | (Anniversary cake)         |
-|  16   | (Festive wreath)   | (Nintendo DS Lite) |       | (Golden chair)             |
+|  16   | Festive wreath     | (Nintendo DS Lite) |       | (Golden chair)             |
 |  17   | Tam o'shanter      | (Snowman head)     |       | (Golden dresser)           |
 |  18   | (Pavé clock)       | Fedora chair       |       | (Golden table)             |
 |  19   | Egg TV             | (Cupid bench)      |       | (Golden closet)            |
@@ -52,7 +52,7 @@ and marked in parentheses.
 |  34   | (Golden bench)     | (Golden wallpaper) |       | (Creepy skeleton)          |
 |  35   | (Golden clock)     | Golden man         |       | (Creepy crystal)           |
 |  36   | Golden carpet      | Golden woman       |       | (Creepy carpet)            |
-|  37   | (Snowman vanity)   | Golden screen      |       | (Creepy stone)             |
+|  37   | Snowman vanity     | Golden screen      |       | (Creepy stone)             |
 |  38   | (Pavé clock)       | (Golden bench)     |       | (Creepy statue)            |
 |  39   | (Egg TV)           | (Golden clock)     |       | (Creepy cauldron)          |
 |  40   | (Sweets player)    | Golden carpet      |       | (Creepy clock)             |

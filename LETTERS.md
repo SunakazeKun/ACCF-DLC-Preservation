@@ -41,7 +41,7 @@ During the preservation process, a couple uncertainties have been identified:
 |  13   | Dalmatian model  |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
 |  14   | Wii locker       |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
 |  15   | Anniversary cake |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
-|  16   | Festive wreath   |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
+|  16   | Festive wreath   |        ✔️        |        ❌        |        ❌         |        ✔️        |        ❌        |
 |  17   | Tam o'shanter    |        ✔️        |       ✔️        |        ✔️        |        ✔️        |       ✔️        |
 |  18   | Pavé clock       |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
 |  19   | Egg TV           |        ✔️        |       ✔️        |        ❌         |        ❌         |        ❌        |
@@ -62,7 +62,7 @@ During the preservation process, a couple uncertainties have been identified:
 |  34   | Golden bench     |        ✔️        |       ✔️        |        ❌         |        ❌         |        ❌        |
 |  35   | Golden clock     |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
 |  36   | Golden carpet    |        ✔️        |       ✔️        |        ✔️        |        ✔️        |       ✔️        |
-|  37   | Snowman vanity   |        ✔️        |        ❌        |        ❌         |        ❌         |        ❌        |
+|  37   | Snowman vanity   |        ✔️        |       ✔️        |        ✔️        |        ✔️        |       ✔️        |
 |  38   | Pavé clock       |        ❌         |        ❌        |        ❌         |        ❌         |        ❌        |
 |  39   | Egg TV           |        ❌         |        ❌        |        ❌         |        ❌         |        ❌        |
 |  40   | Sweets player    |        ❌         |        ❌        |        ❌         |        ❌         |        ❌        |
