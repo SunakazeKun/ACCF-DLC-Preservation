@@ -1,0 +1,1726 @@
+[
+  {
+    "slot_num": 0,
+    "slot_name": "ADD_WALL_00",
+    "item_id": 41264,
+    "has_item": true,
+    "item_name": "Sporty wall",
+    "file_name": "sporty_wall"
+  },
+  {
+    "slot_num": 1,
+    "slot_name": "ADD_WALL_01",
+    "item_id": 41268,
+    "has_item": false
+  },
+  {
+    "slot_num": 2,
+    "slot_name": "ADD_WALL_02",
+    "item_id": 41272,
+    "has_item": true,
+    "item_name": "Golden wallpaper",
+    "file_name": "golden_wallpaper"
+  },
+  {
+    "slot_num": 3,
+    "slot_name": "ADD_WALL_03",
+    "item_id": 41276,
+    "has_item": true,
+    "item_name": "Creepy wallpaper",
+    "file_name": "creepy_wallpaper"
+  },
+  {
+    "slot_num": 4,
+    "slot_name": "ADD_WALL_04",
+    "item_id": 41280,
+    "has_item": false
+  },
+  {
+    "slot_num": 5,
+    "slot_name": "ADD_WALL_05",
+    "item_id": 41284,
+    "has_item": false
+  },
+  {
+    "slot_num": 6,
+    "slot_name": "ADD_WALL_06",
+    "item_id": 41288,
+    "has_item": false
+  },
+  {
+    "slot_num": 7,
+    "slot_name": "ADD_WALL_07",
+    "item_id": 41292,
+    "has_item": false
+  },
+  {
+    "slot_num": 8,
+    "slot_name": "ADD_WALL_08",
+    "item_id": 41296,
+    "has_item": false
+  },
+  {
+    "slot_num": 9,
+    "slot_name": "ADD_WALL_09",
+    "item_id": 41300,
+    "has_item": false
+  },
+  {
+    "slot_num": 10,
+    "slot_name": "ADD_WALL_10",
+    "item_id": 41304,
+    "has_item": false
+  },
+  {
+    "slot_num": 11,
+    "slot_name": "ADD_WALL_11",
+    "item_id": 41308,
+    "has_item": false
+  },
+  {
+    "slot_num": 12,
+    "slot_name": "ADD_WALL_12",
+    "item_id": 41312,
+    "has_item": false
+  },
+  {
+    "slot_num": 13,
+    "slot_name": "ADD_WALL_13",
+    "item_id": 41316,
+    "has_item": false
+  },
+  {
+    "slot_num": 14,
+    "slot_name": "ADD_WALL_14",
+    "item_id": 41320,
+    "has_item": false
+  },
+  {
+    "slot_num": 15,
+    "slot_name": "ADD_WALL_15",
+    "item_id": 41324,
+    "has_item": false
+  },
+  {
+    "slot_num": 16,
+    "slot_name": "ADD_UMBRELLA_00",
+    "item_id": 44000,
+    "has_item": true,
+    "item_name": "Ghost umbrella",
+    "file_name": "ghost_umbrella"
+  },
+  {
+    "slot_num": 17,
+    "slot_name": "ADD_UMBRELLA_01",
+    "item_id": 44004,
+    "has_item": true,
+    "item_name": "Maple umbrella",
+    "file_name": "maple_umbrella"
+  },
+  {
+    "slot_num": 18,
+    "slot_name": "ADD_UMBRELLA_02",
+    "item_id": 44008,
+    "has_item": false
+  },
+  {
+    "slot_num": 19,
+    "slot_name": "ADD_UMBRELLA_03",
+    "item_id": 44012,
+    "has_item": false
+  },
+  {
+    "slot_num": 20,
+    "slot_name": "ADD_UMBRELLA_04",
+    "item_id": 44016,
+    "has_item": false
+  },
+  {
+    "slot_num": 21,
+    "slot_name": "ADD_UMBRELLA_05",
+    "item_id": 44020,
+    "has_item": false
+  },
+  {
+    "slot_num": 22,
+    "slot_name": "ADD_UMBRELLA_06",
+    "item_id": 44024,
+    "has_item": false
+  },
+  {
+    "slot_num": 23,
+    "slot_name": "ADD_UMBRELLA_07",
+    "item_id": 44028,
+    "has_item": false
+  },
+  {
+    "slot_num": 24,
+    "slot_name": "ADD_UMBRELLA_08",
+    "item_id": 44032,
+    "has_item": false
+  },
+  {
+    "slot_num": 25,
+    "slot_name": "ADD_UMBRELLA_09",
+    "item_id": 44036,
+    "has_item": false
+  },
+  {
+    "slot_num": 26,
+    "slot_name": "ADD_UMBRELLA_10",
+    "item_id": 44040,
+    "has_item": false
+  },
+  {
+    "slot_num": 27,
+    "slot_name": "ADD_UMBRELLA_11",
+    "item_id": 44044,
+    "has_item": false
+  },
+  {
+    "slot_num": 28,
+    "slot_name": "ADD_UMBRELLA_12",
+    "item_id": 44048,
+    "has_item": false
+  },
+  {
+    "slot_num": 29,
+    "slot_name": "ADD_UMBRELLA_13",
+    "item_id": 44052,
+    "has_item": false
+  },
+  {
+    "slot_num": 30,
+    "slot_name": "ADD_UMBRELLA_14",
+    "item_id": 44056,
+    "has_item": false
+  },
+  {
+    "slot_num": 31,
+    "slot_name": "ADD_UMBRELLA_15",
+    "item_id": 44060,
+    "has_item": false
+  },
+  {
+    "slot_num": 32,
+    "slot_name": "ADD_CAP_00",
+    "item_id": 44400,
+    "has_item": true,
+    "item_name": "Shamrock hat",
+    "file_name": "shamrock_hat"
+  },
+  {
+    "slot_num": 33,
+    "slot_name": "ADD_CAP_01",
+    "item_id": 44404,
+    "has_item": true,
+    "item_name": "Student cap",
+    "file_name": "student_cap"
+  },
+  {
+    "slot_num": 34,
+    "slot_name": "ADD_CAP_02",
+    "item_id": 44408,
+    "has_item": true,
+    "item_name": "Flamenco hat",
+    "file_name": "flamenco_hat"
+  },
+  {
+    "slot_num": 35,
+    "slot_name": "ADD_CAP_03",
+    "item_id": 44412,
+    "has_item": true,
+    "item_name": "Red team hat",
+    "file_name": "red_team_hat"
+  },
+  {
+    "slot_num": 36,
+    "slot_name": "ADD_CAP_04",
+    "item_id": 44416,
+    "has_item": true,
+    "item_name": "White team hat",
+    "file_name": "white_team_hat"
+  },
+  {
+    "slot_num": 37,
+    "slot_name": "ADD_CAP_05",
+    "item_id": 44420,
+    "has_item": false
+  },
+  {
+    "slot_num": 38,
+    "slot_name": "ADD_CAP_06",
+    "item_id": 44424,
+    "has_item": true,
+    "item_name": "Hot dog hat",
+    "file_name": "hot_dog_hat"
+  },
+  {
+    "slot_num": 39,
+    "slot_name": "ADD_CAP_07",
+    "item_id": 44428,
+    "has_item": true,
+    "item_name": "Celebration hat",
+    "file_name": "celebration_hat"
+  },
+  {
+    "slot_num": 40,
+    "slot_name": "ADD_CAP_08",
+    "item_id": 44432,
+    "has_item": true,
+    "item_name": "Emperor's cap",
+    "file_name": "emperors_cap"
+  },
+  {
+    "slot_num": 41,
+    "slot_name": "ADD_CAP_09",
+    "item_id": 44436,
+    "has_item": true,
+    "item_name": "Banana split hat",
+    "file_name": "banana_split_hat"
+  },
+  {
+    "slot_num": 42,
+    "slot_name": "ADD_CAP_10",
+    "item_id": 44440,
+    "has_item": true,
+    "item_name": "School cap",
+    "file_name": "school_cap"
+  },
+  {
+    "slot_num": 43,
+    "slot_name": "ADD_CAP_11",
+    "item_id": 44444,
+    "has_item": true,
+    "item_name": "White school cap",
+    "file_name": "white_school_cap"
+  },
+  {
+    "slot_num": 44,
+    "slot_name": "ADD_CAP_12",
+    "item_id": 44448,
+    "has_item": true,
+    "item_name": "White police cap",
+    "file_name": "white_police_cap"
+  },
+  {
+    "slot_num": 45,
+    "slot_name": "ADD_CAP_13",
+    "item_id": 44452,
+    "has_item": false
+  },
+  {
+    "slot_num": 46,
+    "slot_name": "ADD_CAP_14",
+    "item_id": 44456,
+    "has_item": false
+  },
+  {
+    "slot_num": 47,
+    "slot_name": "ADD_CAP_15",
+    "item_id": 44460,
+    "has_item": false
+  },
+  {
+    "slot_num": 48,
+    "slot_name": "ADD_EXCAP_00",
+    "item_id": 44720,
+    "has_item": true,
+    "item_name": "Red Pikmin",
+    "file_name": "red_pikmin"
+  },
+  {
+    "slot_num": 49,
+    "slot_name": "ADD_EXCAP_01",
+    "item_id": 44724,
+    "has_item": true,
+    "item_name": "Blue Pikmin",
+    "file_name": "blue_pikmin"
+  },
+  {
+    "slot_num": 50,
+    "slot_name": "ADD_EXCAP_02",
+    "item_id": 44728,
+    "has_item": true,
+    "item_name": "Yellow Pikmin",
+    "file_name": "yellow_pikmin"
+  },
+  {
+    "slot_num": 51,
+    "slot_name": "ADD_EXCAP_03",
+    "item_id": 44732,
+    "has_item": true,
+    "item_name": "Girl's day updo",
+    "file_name": "girls_day_updo"
+  },
+  {
+    "slot_num": 52,
+    "slot_name": "ADD_EXCAP_04",
+    "item_id": 44736,
+    "has_item": true,
+    "item_name": "Green headgear",
+    "file_name": "green_headgear"
+  },
+  {
+    "slot_num": 53,
+    "slot_name": "ADD_EXCAP_05",
+    "item_id": 44740,
+    "has_item": true,
+    "item_name": "Red headgear",
+    "file_name": "red_headgear"
+  },
+  {
+    "slot_num": 54,
+    "slot_name": "ADD_EXCAP_06",
+    "item_id": 44744,
+    "has_item": true,
+    "item_name": "Snowman head",
+    "file_name": "snowman_head"
+  },
+  {
+    "slot_num": 55,
+    "slot_name": "ADD_EXCAP_07",
+    "item_id": 44748,
+    "has_item": true,
+    "item_name": "Tsunokakushi",
+    "file_name": "tsunokakushi"
+  },
+  {
+    "slot_num": 56,
+    "slot_name": "ADD_EXCAP_08",
+    "item_id": 44752,
+    "has_item": true,
+    "item_name": "Kintaro wig",
+    "file_name": "kintaro_wig"
+  },
+  {
+    "slot_num": 57,
+    "slot_name": "ADD_EXCAP_09",
+    "item_id": 44756,
+    "has_item": true,
+    "item_name": "Guard's helmet",
+    "file_name": "guards_helmet"
+  },
+  {
+    "slot_num": 58,
+    "slot_name": "ADD_EXCAP_10",
+    "item_id": 44760,
+    "has_item": true,
+    "item_name": "Tam o'shanter",
+    "file_name": "tam_oshanter"
+  },
+  {
+    "slot_num": 59,
+    "slot_name": "ADD_EXCAP_11",
+    "item_id": 44764,
+    "has_item": true,
+    "item_name": "Red horned hat",
+    "file_name": "red_horned_hat"
+  },
+  {
+    "slot_num": 60,
+    "slot_name": "ADD_EXCAP_12",
+    "item_id": 44768,
+    "has_item": false
+  },
+  {
+    "slot_num": 61,
+    "slot_name": "ADD_EXCAP_13",
+    "item_id": 44772,
+    "has_item": false
+  },
+  {
+    "slot_num": 62,
+    "slot_name": "ADD_EXCAP_14",
+    "item_id": 44776,
+    "has_item": false
+  },
+  {
+    "slot_num": 63,
+    "slot_name": "ADD_EXCAP_15",
+    "item_id": 44780,
+    "has_item": false
+  },
+  {
+    "slot_num": 64,
+    "slot_name": "ADD_ACC_00",
+    "item_id": 45264,
+    "has_item": true,
+    "item_name": "Ladder shades",
+    "file_name": "ladder_shades"
+  },
+  {
+    "slot_num": 65,
+    "slot_name": "ADD_ACC_01",
+    "item_id": 45268,
+    "has_item": false
+  },
+  {
+    "slot_num": 66,
+    "slot_name": "ADD_ACC_02",
+    "item_id": 45272,
+    "has_item": false
+  },
+  {
+    "slot_num": 67,
+    "slot_name": "ADD_ACC_03",
+    "item_id": 45276,
+    "has_item": false
+  },
+  {
+    "slot_num": 68,
+    "slot_name": "ADD_ACC_04",
+    "item_id": 45280,
+    "has_item": false
+  },
+  {
+    "slot_num": 69,
+    "slot_name": "ADD_ACC_05",
+    "item_id": 45284,
+    "has_item": false
+  },
+  {
+    "slot_num": 70,
+    "slot_name": "ADD_ACC_06",
+    "item_id": 45288,
+    "has_item": false
+  },
+  {
+    "slot_num": 71,
+    "slot_name": "ADD_ACC_07",
+    "item_id": 45292,
+    "has_item": false
+  },
+  {
+    "slot_num": 72,
+    "slot_name": "ADD_ACC_08",
+    "item_id": 45296,
+    "has_item": false
+  },
+  {
+    "slot_num": 73,
+    "slot_name": "ADD_ACC_09",
+    "item_id": 45300,
+    "has_item": false
+  },
+  {
+    "slot_num": 74,
+    "slot_name": "ADD_ACC_10",
+    "item_id": 45304,
+    "has_item": false
+  },
+  {
+    "slot_num": 75,
+    "slot_name": "ADD_ACC_11",
+    "item_id": 45308,
+    "has_item": false
+  },
+  {
+    "slot_num": 76,
+    "slot_name": "ADD_ACC_12",
+    "item_id": 45312,
+    "has_item": false
+  },
+  {
+    "slot_num": 77,
+    "slot_name": "ADD_ACC_13",
+    "item_id": 45316,
+    "has_item": false
+  },
+  {
+    "slot_num": 78,
+    "slot_name": "ADD_ACC_14",
+    "item_id": 45320,
+    "has_item": false
+  },
+  {
+    "slot_num": 79,
+    "slot_name": "ADD_ACC_15",
+    "item_id": 45324,
+    "has_item": false
+  },
+  {
+    "slot_num": 80,
+    "slot_name": "ADD_FTR_000",
+    "item_id": 51264,
+    "has_item": true,
+    "item_name": "Top",
+    "file_name": "top"
+  },
+  {
+    "slot_num": 81,
+    "slot_name": "ADD_FTR_001",
+    "item_id": 51268,
+    "has_item": true,
+    "item_name": "Tokonoma",
+    "file_name": "tokonoma"
+  },
+  {
+    "slot_num": 82,
+    "slot_name": "ADD_FTR_002",
+    "item_id": 51272,
+    "has_item": true,
+    "item_name": "Nintendo DSi W",
+    "file_name": "nintendo_dsi_w"
+  },
+  {
+    "slot_num": 83,
+    "slot_name": "ADD_FTR_003",
+    "item_id": 51276,
+    "has_item": true,
+    "item_name": "Carp banner",
+    "file_name": "carp_banner"
+  },
+  {
+    "slot_num": 84,
+    "slot_name": "ADD_FTR_004",
+    "item_id": 51280,
+    "has_item": true,
+    "item_name": "Eggplant cow",
+    "file_name": "eggplant_cow"
+  },
+  {
+    "slot_num": 85,
+    "slot_name": "ADD_FTR_005",
+    "item_id": 51284,
+    "has_item": true,
+    "item_name": "Nintendo DSi B",
+    "file_name": "nintendo_dsi_b"
+  },
+  {
+    "slot_num": 86,
+    "slot_name": "ADD_FTR_006",
+    "item_id": 51288,
+    "has_item": true,
+    "item_name": "Bus model",
+    "file_name": "bus_model"
+  },
+  {
+    "slot_num": 87,
+    "slot_name": "ADD_FTR_007",
+    "item_id": 51292,
+    "has_item": true,
+    "item_name": "Morning glory",
+    "file_name": "morning_glory"
+  },
+  {
+    "slot_num": 88,
+    "slot_name": "ADD_FTR_008",
+    "item_id": 51296,
+    "has_item": true,
+    "item_name": "Eiffel Tower",
+    "file_name": "eiffel_tower"
+  },
+  {
+    "slot_num": 89,
+    "slot_name": "ADD_FTR_009",
+    "item_id": 51300,
+    "has_item": true,
+    "item_name": "Dolphin model",
+    "file_name": "dolphin_model"
+  },
+  {
+    "slot_num": 90,
+    "slot_name": "ADD_FTR_010",
+    "item_id": 51304,
+    "has_item": true,
+    "item_name": "Gamecube dresser",
+    "file_name": "gamecube_dresser"
+  },
+  {
+    "slot_num": 91,
+    "slot_name": "ADD_FTR_011",
+    "item_id": 51308,
+    "has_item": true,
+    "item_name": "Pile of leaves",
+    "file_name": "pile_of_leaves"
+  },
+  {
+    "slot_num": 92,
+    "slot_name": "ADD_FTR_012",
+    "item_id": 51312,
+    "has_item": true,
+    "item_name": "Sand castle",
+    "file_name": "sand_castle"
+  },
+  {
+    "slot_num": 93,
+    "slot_name": "ADD_FTR_013",
+    "item_id": 51316,
+    "has_item": true,
+    "item_name": "Shopping cart",
+    "file_name": "shopping_cart"
+  },
+  {
+    "slot_num": 94,
+    "slot_name": "ADD_FTR_014",
+    "item_id": 51320,
+    "has_item": false
+  },
+  {
+    "slot_num": 95,
+    "slot_name": "ADD_FTR_015",
+    "item_id": 51324,
+    "has_item": true,
+    "item_name": "Chihuahua model",
+    "file_name": "chihuahua_model"
+  },
+  {
+    "slot_num": 96,
+    "slot_name": "ADD_FTR_016",
+    "item_id": 51328,
+    "has_item": true,
+    "item_name": "Dalmatian model",
+    "file_name": "dalmatian_model"
+  },
+  {
+    "slot_num": 97,
+    "slot_name": "ADD_FTR_017",
+    "item_id": 51332,
+    "has_item": true,
+    "item_name": "Dachshund model",
+    "file_name": "dachshund_model"
+  },
+  {
+    "slot_num": 98,
+    "slot_name": "ADD_FTR_018",
+    "item_id": 51336,
+    "has_item": true,
+    "item_name": "Labrador model",
+    "file_name": "labrador_model"
+  },
+  {
+    "slot_num": 99,
+    "slot_name": "ADD_FTR_019",
+    "item_id": 51340,
+    "has_item": true,
+    "item_name": "Election poster",
+    "file_name": "election_poster"
+  },
+  {
+    "slot_num": 100,
+    "slot_name": "ADD_FTR_020",
+    "item_id": 51344,
+    "has_item": true,
+    "item_name": "Anniversary cake",
+    "file_name": "anniversary_cake"
+  },
+  {
+    "slot_num": 101,
+    "slot_name": "ADD_FTR_021",
+    "item_id": 51348,
+    "has_item": true,
+    "item_name": "Festive wreath",
+    "file_name": "festive_wreath"
+  },
+  {
+    "slot_num": 102,
+    "slot_name": "ADD_FTR_022",
+    "item_id": 51352,
+    "has_item": false
+  },
+  {
+    "slot_num": 103,
+    "slot_name": "ADD_FTR_023",
+    "item_id": 51356,
+    "has_item": true,
+    "item_name": "Wii locker",
+    "file_name": "wii_locker"
+  },
+  {
+    "slot_num": 104,
+    "slot_name": "ADD_FTR_024",
+    "item_id": 51360,
+    "has_item": true,
+    "item_name": "Hagoita",
+    "file_name": "hagoita"
+  },
+  {
+    "slot_num": 105,
+    "slot_name": "ADD_FTR_025",
+    "item_id": 51364,
+    "has_item": true,
+    "item_name": "Blossom lantern",
+    "file_name": "blossom_lantern"
+  },
+  {
+    "slot_num": 106,
+    "slot_name": "ADD_FTR_026",
+    "item_id": 51368,
+    "has_item": true,
+    "item_name": "Cucumber horse",
+    "file_name": "cucumber_horse"
+  },
+  {
+    "slot_num": 107,
+    "slot_name": "ADD_FTR_027",
+    "item_id": 51372,
+    "has_item": true,
+    "item_name": "Nintendo DS Lite",
+    "file_name": "nintendo_ds_lite"
+  },
+  {
+    "slot_num": 108,
+    "slot_name": "ADD_FTR_028",
+    "item_id": 51376,
+    "has_item": false
+  },
+  {
+    "slot_num": 109,
+    "slot_name": "ADD_FTR_029",
+    "item_id": 51380,
+    "has_item": false
+  },
+  {
+    "slot_num": 110,
+    "slot_name": "ADD_FTR_030",
+    "item_id": 51384,
+    "has_item": false
+  },
+  {
+    "slot_num": 111,
+    "slot_name": "ADD_FTR_031",
+    "item_id": 51388,
+    "has_item": false
+  },
+  {
+    "slot_num": 112,
+    "slot_name": "ADD_FTR_032",
+    "item_id": 51392,
+    "has_item": true,
+    "item_name": "Fedora chair",
+    "file_name": "fedora_chair"
+  },
+  {
+    "slot_num": 113,
+    "slot_name": "ADD_FTR_033",
+    "item_id": 51396,
+    "has_item": false
+  },
+  {
+    "slot_num": 114,
+    "slot_name": "ADD_FTR_034",
+    "item_id": 51400,
+    "has_item": true,
+    "item_name": "Kapp'n model",
+    "file_name": "kappn_model"
+  },
+  {
+    "slot_num": 115,
+    "slot_name": "ADD_FTR_035",
+    "item_id": 51404,
+    "has_item": false
+  },
+  {
+    "slot_num": 116,
+    "slot_name": "ADD_FTR_036",
+    "item_id": 51408,
+    "has_item": false
+  },
+  {
+    "slot_num": 117,
+    "slot_name": "ADD_FTR_037",
+    "item_id": 51412,
+    "has_item": false
+  },
+  {
+    "slot_num": 118,
+    "slot_name": "ADD_FTR_038",
+    "item_id": 51416,
+    "has_item": false
+  },
+  {
+    "slot_num": 119,
+    "slot_name": "ADD_FTR_039",
+    "item_id": 51420,
+    "has_item": false
+  },
+  {
+    "slot_num": 120,
+    "slot_name": "ADD_FTR_040",
+    "item_id": 51424,
+    "has_item": false
+  },
+  {
+    "slot_num": 121,
+    "slot_name": "ADD_FTR_041",
+    "item_id": 51428,
+    "has_item": true,
+    "item_name": "Tteok plate",
+    "file_name": "tteok_plate"
+  },
+  {
+    "slot_num": 122,
+    "slot_name": "ADD_FTR_042",
+    "item_id": 51432,
+    "has_item": true,
+    "item_name": "Kimbap plate",
+    "file_name": "kimbap_plate"
+  },
+  {
+    "slot_num": 123,
+    "slot_name": "ADD_FTR_043",
+    "item_id": 51436,
+    "has_item": true,
+    "item_name": "Samgyetang bowl",
+    "file_name": "samgyetang_bowl"
+  },
+  {
+    "slot_num": 124,
+    "slot_name": "ADD_FTR_044",
+    "item_id": 51440,
+    "has_item": true,
+    "item_name": "Shaved ice lamp",
+    "file_name": "shaved_ice_lamp"
+  },
+  {
+    "slot_num": 125,
+    "slot_name": "ADD_FTR_045",
+    "item_id": 51444,
+    "has_item": false
+  },
+  {
+    "slot_num": 126,
+    "slot_name": "ADD_FTR_046",
+    "item_id": 51448,
+    "has_item": true,
+    "item_name": "Flower bouquet",
+    "file_name": "flower_bouquet"
+  },
+  {
+    "slot_num": 127,
+    "slot_name": "ADD_FTR_047",
+    "item_id": 51452,
+    "has_item": true,
+    "item_name": "Cupid bench",
+    "file_name": "cupid_bench"
+  },
+  {
+    "slot_num": 128,
+    "slot_name": "ADD_FTR_048",
+    "item_id": 51456,
+    "has_item": false
+  },
+  {
+    "slot_num": 129,
+    "slot_name": "ADD_FTR_049",
+    "item_id": 51460,
+    "has_item": false
+  },
+  {
+    "slot_num": 130,
+    "slot_name": "ADD_FTR_050",
+    "item_id": 51464,
+    "has_item": false
+  },
+  {
+    "slot_num": 131,
+    "slot_name": "ADD_FTR_051",
+    "item_id": 51468,
+    "has_item": true,
+    "item_name": "Snowman vanity",
+    "file_name": "snowman_vanity"
+  },
+  {
+    "slot_num": 132,
+    "slot_name": "ADD_FTR_052",
+    "item_id": 51472,
+    "has_item": true,
+    "item_name": "Mushroom rack",
+    "file_name": "mushroom_rack"
+  },
+  {
+    "slot_num": 133,
+    "slot_name": "ADD_FTR_053",
+    "item_id": 51476,
+    "has_item": true,
+    "item_name": "Pavé clock",
+    "file_name": "pave_clock"
+  },
+  {
+    "slot_num": 134,
+    "slot_name": "ADD_FTR_054",
+    "item_id": 51480,
+    "has_item": true,
+    "item_name": "Egg tv",
+    "file_name": "egg_tv"
+  },
+  {
+    "slot_num": 135,
+    "slot_name": "ADD_FTR_055",
+    "item_id": 51484,
+    "has_item": true,
+    "item_name": "Jingle tv",
+    "file_name": "jingle_tv"
+  },
+  {
+    "slot_num": 136,
+    "slot_name": "ADD_FTR_056",
+    "item_id": 51488,
+    "has_item": true,
+    "item_name": "Gracie dresser",
+    "file_name": "gracie_dresser"
+  },
+  {
+    "slot_num": 137,
+    "slot_name": "ADD_FTR_057",
+    "item_id": 51492,
+    "has_item": true,
+    "item_name": "Sweets player",
+    "file_name": "sweets_player"
+  },
+  {
+    "slot_num": 138,
+    "slot_name": "ADD_FTR_058",
+    "item_id": 51496,
+    "has_item": false
+  },
+  {
+    "slot_num": 139,
+    "slot_name": "ADD_FTR_059",
+    "item_id": 51500,
+    "has_item": true,
+    "item_name": "Golden bed",
+    "file_name": "golden_bed"
+  },
+  {
+    "slot_num": 140,
+    "slot_name": "ADD_FTR_060",
+    "item_id": 51504,
+    "has_item": true,
+    "item_name": "Golden dresser",
+    "file_name": "golden_dresser"
+  },
+  {
+    "slot_num": 141,
+    "slot_name": "ADD_FTR_061",
+    "item_id": 51508,
+    "has_item": true,
+    "item_name": "Golden closet",
+    "file_name": "golden_closet"
+  },
+  {
+    "slot_num": 142,
+    "slot_name": "ADD_FTR_062",
+    "item_id": 51512,
+    "has_item": true,
+    "item_name": "Golden chair",
+    "file_name": "golden_chair"
+  },
+  {
+    "slot_num": 143,
+    "slot_name": "ADD_FTR_068",
+    "item_id": 51516,
+    "has_item": true,
+    "item_name": "Golden bench",
+    "file_name": "golden_bench"
+  },
+  {
+    "slot_num": 144,
+    "slot_name": "ADD_FTR_063",
+    "item_id": 51520,
+    "has_item": true,
+    "item_name": "Golden table",
+    "file_name": "golden_table"
+  },
+  {
+    "slot_num": 145,
+    "slot_name": "ADD_FTR_064",
+    "item_id": 51524,
+    "has_item": true,
+    "item_name": "Golden clock",
+    "file_name": "golden_clock"
+  },
+  {
+    "slot_num": 146,
+    "slot_name": "ADD_FTR_065",
+    "item_id": 51528,
+    "has_item": true,
+    "item_name": "Golden man",
+    "file_name": "golden_man"
+  },
+  {
+    "slot_num": 147,
+    "slot_name": "ADD_FTR_066",
+    "item_id": 51532,
+    "has_item": true,
+    "item_name": "Golden woman",
+    "file_name": "golden_woman"
+  },
+  {
+    "slot_num": 148,
+    "slot_name": "ADD_FTR_067",
+    "item_id": 51536,
+    "has_item": true,
+    "item_name": "Golden screen",
+    "file_name": "golden_screen"
+  },
+  {
+    "slot_num": 149,
+    "slot_name": "ADD_FTR_069",
+    "item_id": 51540,
+    "has_item": true,
+    "item_name": "Creepy skeleton",
+    "file_name": "creepy_skeleton"
+  },
+  {
+    "slot_num": 150,
+    "slot_name": "ADD_FTR_070",
+    "item_id": 51544,
+    "has_item": true,
+    "item_name": "Creepy cauldron",
+    "file_name": "creepy_cauldron"
+  },
+  {
+    "slot_num": 151,
+    "slot_name": "ADD_FTR_071",
+    "item_id": 51548,
+    "has_item": true,
+    "item_name": "Creepy bat stone",
+    "file_name": "creepy_bat_stone"
+  },
+  {
+    "slot_num": 152,
+    "slot_name": "ADD_FTR_072",
+    "item_id": 51552,
+    "has_item": true,
+    "item_name": "Creepy stone",
+    "file_name": "creepy_stone"
+  },
+  {
+    "slot_num": 153,
+    "slot_name": "ADD_FTR_073",
+    "item_id": 51556,
+    "has_item": true,
+    "item_name": "Creepy coffin",
+    "file_name": "creepy_coffin"
+  },
+  {
+    "slot_num": 154,
+    "slot_name": "ADD_FTR_074",
+    "item_id": 51560,
+    "has_item": true,
+    "item_name": "Creepy crystal",
+    "file_name": "creepy_crystal"
+  },
+  {
+    "slot_num": 155,
+    "slot_name": "ADD_FTR_075",
+    "item_id": 51564,
+    "has_item": true,
+    "item_name": "Creepy clock",
+    "file_name": "creepy_clock"
+  },
+  {
+    "slot_num": 156,
+    "slot_name": "ADD_FTR_076",
+    "item_id": 51568,
+    "has_item": true,
+    "item_name": "Creepy statue",
+    "file_name": "creepy_statue"
+  },
+  {
+    "slot_num": 157,
+    "slot_name": "ADD_FTR_077",
+    "item_id": 51572,
+    "has_item": false
+  },
+  {
+    "slot_num": 158,
+    "slot_name": "ADD_FTR_078",
+    "item_id": 51576,
+    "has_item": false
+  },
+  {
+    "slot_num": 159,
+    "slot_name": "ADD_FTR_079",
+    "item_id": 51580,
+    "has_item": false
+  },
+  {
+    "slot_num": 160,
+    "slot_name": "ADD_FTR_080",
+    "item_id": 51584,
+    "has_item": false
+  },
+  {
+    "slot_num": 161,
+    "slot_name": "ADD_FTR_081",
+    "item_id": 51588,
+    "has_item": false
+  },
+  {
+    "slot_num": 162,
+    "slot_name": "ADD_FTR_082",
+    "item_id": 51592,
+    "has_item": false
+  },
+  {
+    "slot_num": 163,
+    "slot_name": "ADD_FTR_083",
+    "item_id": 51596,
+    "has_item": false
+  },
+  {
+    "slot_num": 164,
+    "slot_name": "ADD_FTR_084",
+    "item_id": 51600,
+    "has_item": false
+  },
+  {
+    "slot_num": 165,
+    "slot_name": "ADD_FTR_085",
+    "item_id": 51604,
+    "has_item": false
+  },
+  {
+    "slot_num": 166,
+    "slot_name": "ADD_FTR_086",
+    "item_id": 51608,
+    "has_item": false
+  },
+  {
+    "slot_num": 167,
+    "slot_name": "ADD_FTR_087",
+    "item_id": 51612,
+    "has_item": false
+  },
+  {
+    "slot_num": 168,
+    "slot_name": "ADD_FTR_088",
+    "item_id": 51616,
+    "has_item": false
+  },
+  {
+    "slot_num": 169,
+    "slot_name": "ADD_FTR_089",
+    "item_id": 51620,
+    "has_item": false
+  },
+  {
+    "slot_num": 170,
+    "slot_name": "ADD_FTR_090",
+    "item_id": 51624,
+    "has_item": false
+  },
+  {
+    "slot_num": 171,
+    "slot_name": "ADD_FTR_091",
+    "item_id": 51628,
+    "has_item": false
+  },
+  {
+    "slot_num": 172,
+    "slot_name": "ADD_FTR_092",
+    "item_id": 51632,
+    "has_item": false
+  },
+  {
+    "slot_num": 173,
+    "slot_name": "ADD_FTR_093",
+    "item_id": 51636,
+    "has_item": false
+  },
+  {
+    "slot_num": 174,
+    "slot_name": "ADD_FTR_094",
+    "item_id": 51640,
+    "has_item": false
+  },
+  {
+    "slot_num": 175,
+    "slot_name": "ADD_FTR_095",
+    "item_id": 51644,
+    "has_item": false
+  },
+  {
+    "slot_num": 176,
+    "slot_name": "ADD_FTR_096",
+    "item_id": 51648,
+    "has_item": false
+  },
+  {
+    "slot_num": 177,
+    "slot_name": "ADD_FTR_097",
+    "item_id": 51652,
+    "has_item": false
+  },
+  {
+    "slot_num": 178,
+    "slot_name": "ADD_FTR_098",
+    "item_id": 51656,
+    "has_item": false
+  },
+  {
+    "slot_num": 179,
+    "slot_name": "ADD_FTR_099",
+    "item_id": 51660,
+    "has_item": false
+  },
+  {
+    "slot_num": 180,
+    "slot_name": "ADD_FTR_100",
+    "item_id": 51664,
+    "has_item": false
+  },
+  {
+    "slot_num": 181,
+    "slot_name": "ADD_FTR_101",
+    "item_id": 51668,
+    "has_item": false
+  },
+  {
+    "slot_num": 182,
+    "slot_name": "ADD_FTR_102",
+    "item_id": 51672,
+    "has_item": false
+  },
+  {
+    "slot_num": 183,
+    "slot_name": "ADD_FTR_103",
+    "item_id": 51676,
+    "has_item": false
+  },
+  {
+    "slot_num": 184,
+    "slot_name": "ADD_FTR_104",
+    "item_id": 51680,
+    "has_item": false
+  },
+  {
+    "slot_num": 185,
+    "slot_name": "ADD_FTR_105",
+    "item_id": 51684,
+    "has_item": false
+  },
+  {
+    "slot_num": 186,
+    "slot_name": "ADD_FTR_106",
+    "item_id": 51688,
+    "has_item": false
+  },
+  {
+    "slot_num": 187,
+    "slot_name": "ADD_FTR_107",
+    "item_id": 51692,
+    "has_item": false
+  },
+  {
+    "slot_num": 188,
+    "slot_name": "ADD_FTR_108",
+    "item_id": 51696,
+    "has_item": false
+  },
+  {
+    "slot_num": 189,
+    "slot_name": "ADD_FTR_109",
+    "item_id": 51700,
+    "has_item": false
+  },
+  {
+    "slot_num": 190,
+    "slot_name": "ADD_FTR_110",
+    "item_id": 51704,
+    "has_item": false
+  },
+  {
+    "slot_num": 191,
+    "slot_name": "ADD_FTR_111",
+    "item_id": 51708,
+    "has_item": false
+  },
+  {
+    "slot_num": 192,
+    "slot_name": "ADD_FTR_115",
+    "item_id": 51724,
+    "has_item": false
+  },
+  {
+    "slot_num": 193,
+    "slot_name": "ADD_FTR_116",
+    "item_id": 51728,
+    "has_item": false
+  },
+  {
+    "slot_num": 194,
+    "slot_name": "ADD_FTR_117",
+    "item_id": 51732,
+    "has_item": false
+  },
+  {
+    "slot_num": 195,
+    "slot_name": "ADD_FTR_118",
+    "item_id": 51736,
+    "has_item": false
+  },
+  {
+    "slot_num": 196,
+    "slot_name": "ADD_FTR_119",
+    "item_id": 51740,
+    "has_item": false
+  },
+  {
+    "slot_num": 197,
+    "slot_name": "ADD_FTR_120",
+    "item_id": 51744,
+    "has_item": false
+  },
+  {
+    "slot_num": 198,
+    "slot_name": "ADD_FTR_121",
+    "item_id": 51748,
+    "has_item": false
+  },
+  {
+    "slot_num": 199,
+    "slot_name": "ADD_FTR_122",
+    "item_id": 51752,
+    "has_item": false
+  },
+  {
+    "slot_num": 200,
+    "slot_name": "ADD_FTR_123",
+    "item_id": 51756,
+    "has_item": false
+  },
+  {
+    "slot_num": 201,
+    "slot_name": "ADD_FTR_124",
+    "item_id": 51760,
+    "has_item": false
+  },
+  {
+    "slot_num": 202,
+    "slot_name": "ADD_FTR_125",
+    "item_id": 51764,
+    "has_item": false
+  },
+  {
+    "slot_num": 203,
+    "slot_name": "ADD_FTR_126",
+    "item_id": 51768,
+    "has_item": false
+  },
+  {
+    "slot_num": 204,
+    "slot_name": "ADD_FTR_127",
+    "item_id": 51772,
+    "has_item": false
+  },
+  {
+    "slot_num": 205,
+    "slot_name": "ADD_FTR_128",
+    "item_id": 51776,
+    "has_item": false
+  },
+  {
+    "slot_num": 206,
+    "slot_name": "ADD_FTR_129",
+    "item_id": 51780,
+    "has_item": false
+  },
+  {
+    "slot_num": 207,
+    "slot_name": "ADD_FTR_130",
+    "item_id": 51784,
+    "has_item": false
+  },
+  {
+    "slot_num": 208,
+    "slot_name": "ADD_FTR_112",
+    "item_id": 51712,
+    "has_item": false
+  },
+  {
+    "slot_num": 209,
+    "slot_name": "ADD_FTR_113",
+    "item_id": 51716,
+    "has_item": false
+  },
+  {
+    "slot_num": 210,
+    "slot_name": "ADD_FTR_114",
+    "item_id": 51720,
+    "has_item": false
+  },
+  {
+    "slot_num": 211,
+    "slot_name": "ADD_FTR_131",
+    "item_id": 51788,
+    "has_item": false
+  },
+  {
+    "slot_num": 212,
+    "slot_name": "ADD_FTR_132",
+    "item_id": 51792,
+    "has_item": false
+  },
+  {
+    "slot_num": 213,
+    "slot_name": "ADD_FTR_133",
+    "item_id": 51796,
+    "has_item": false
+  },
+  {
+    "slot_num": 214,
+    "slot_name": "ADD_FTR_134",
+    "item_id": 51800,
+    "has_item": false
+  },
+  {
+    "slot_num": 215,
+    "slot_name": "ADD_FTR_135",
+    "item_id": 51804,
+    "has_item": false
+  },
+  {
+    "slot_num": 216,
+    "slot_name": "ADD_FTR_136",
+    "item_id": 51808,
+    "has_item": false
+  },
+  {
+    "slot_num": 217,
+    "slot_name": "ADD_FTR_137",
+    "item_id": 51812,
+    "has_item": false
+  },
+  {
+    "slot_num": 218,
+    "slot_name": "ADD_FTR_138",
+    "item_id": 51816,
+    "has_item": false
+  },
+  {
+    "slot_num": 219,
+    "slot_name": "ADD_FTR_139",
+    "item_id": 51820,
+    "has_item": false
+  },
+  {
+    "slot_num": 220,
+    "slot_name": "ADD_FTR_140",
+    "item_id": 51824,
+    "has_item": false
+  },
+  {
+    "slot_num": 221,
+    "slot_name": "ADD_FTR_141",
+    "item_id": 51828,
+    "has_item": false
+  },
+  {
+    "slot_num": 222,
+    "slot_name": "ADD_FTR_142",
+    "item_id": 51832,
+    "has_item": false
+  },
+  {
+    "slot_num": 223,
+    "slot_name": "ADD_FTR_143",
+    "item_id": 51836,
+    "has_item": false
+  },
+  {
+    "slot_num": 224,
+    "slot_name": "ADD_FTR_144",
+    "item_id": 51840,
+    "has_item": false
+  },
+  {
+    "slot_num": 225,
+    "slot_name": "ADD_FTR_145",
+    "item_id": 51844,
+    "has_item": false
+  },
+  {
+    "slot_num": 226,
+    "slot_name": "ADD_FTR_146",
+    "item_id": 51848,
+    "has_item": false
+  },
+  {
+    "slot_num": 227,
+    "slot_name": "ADD_FTR_147",
+    "item_id": 51852,
+    "has_item": false
+  },
+  {
+    "slot_num": 228,
+    "slot_name": "ADD_FTR_148",
+    "item_id": 51856,
+    "has_item": false
+  },
+  {
+    "slot_num": 229,
+    "slot_name": "ADD_FTR_149",
+    "item_id": 51860,
+    "has_item": false
+  },
+  {
+    "slot_num": 230,
+    "slot_name": "ADD_FTR_150",
+    "item_id": 51864,
+    "has_item": false
+  },
+  {
+    "slot_num": 231,
+    "slot_name": "ADD_FTR_151",
+    "item_id": 51868,
+    "has_item": false
+  },
+  {
+    "slot_num": 232,
+    "slot_name": "ADD_FTR_152",
+    "item_id": 51872,
+    "has_item": false
+  },
+  {
+    "slot_num": 233,
+    "slot_name": "ADD_FTR_153",
+    "item_id": 51876,
+    "has_item": false
+  },
+  {
+    "slot_num": 234,
+    "slot_name": "ADD_FTR_154",
+    "item_id": 51880,
+    "has_item": false
+  },
+  {
+    "slot_num": 235,
+    "slot_name": "ADD_FTR_155",
+    "item_id": 51884,
+    "has_item": false
+  },
+  {
+    "slot_num": 236,
+    "slot_name": "ADD_FTR_156",
+    "item_id": 51888,
+    "has_item": false
+  },
+  {
+    "slot_num": 237,
+    "slot_name": "ADD_FTR_157",
+    "item_id": 51892,
+    "has_item": false
+  },
+  {
+    "slot_num": 238,
+    "slot_name": "ADD_FTR_158",
+    "item_id": 51896,
+    "has_item": false
+  },
+  {
+    "slot_num": 239,
+    "slot_name": "ADD_FTR_159",
+    "item_id": 51900,
+    "has_item": false
+  },
+  {
+    "slot_num": 240,
+    "slot_name": "ADD_CARPET_00",
+    "item_id": 42064,
+    "has_item": true,
+    "item_name": "Hopscotch floor",
+    "file_name": "hopscotch_floor"
+  },
+  {
+    "slot_num": 241,
+    "slot_name": "ADD_CARPET_01",
+    "item_id": 42068,
+    "has_item": true,
+    "item_name": "Sporty floor",
+    "file_name": "sporty_floor"
+  },
+  {
+    "slot_num": 242,
+    "slot_name": "ADD_CARPET_02",
+    "item_id": 42072,
+    "has_item": true,
+    "item_name": "Wildflower floor",
+    "file_name": "wildflower_floor"
+  },
+  {
+    "slot_num": 243,
+    "slot_name": "ADD_CARPET_03",
+    "item_id": 42076,
+    "has_item": true,
+    "item_name": "Golden carpet",
+    "file_name": "golden_carpet"
+  },
+  {
+    "slot_num": 244,
+    "slot_name": "ADD_CARPET_04",
+    "item_id": 42080,
+    "has_item": true,
+    "item_name": "Creepy carpet",
+    "file_name": "creepy_carpet"
+  },
+  {
+    "slot_num": 245,
+    "slot_name": "ADD_CARPET_05",
+    "item_id": 42084,
+    "has_item": false
+  },
+  {
+    "slot_num": 246,
+    "slot_name": "ADD_CARPET_06",
+    "item_id": 42088,
+    "has_item": false
+  },
+  {
+    "slot_num": 247,
+    "slot_name": "ADD_CARPET_07",
+    "item_id": 42092,
+    "has_item": false
+  },
+  {
+    "slot_num": 248,
+    "slot_name": "ADD_CARPET_08",
+    "item_id": 42096,
+    "has_item": false
+  },
+  {
+    "slot_num": 249,
+    "slot_name": "ADD_CARPET_09",
+    "item_id": 42100,
+    "has_item": false
+  },
+  {
+    "slot_num": 250,
+    "slot_name": "ADD_CARPET_10",
+    "item_id": 42104,
+    "has_item": false
+  },
+  {
+    "slot_num": 251,
+    "slot_name": "ADD_CARPET_11",
+    "item_id": 42108,
+    "has_item": false
+  },
+  {
+    "slot_num": 252,
+    "slot_name": "ADD_CARPET_12",
+    "item_id": 42112,
+    "has_item": false
+  },
+  {
+    "slot_num": 253,
+    "slot_name": "ADD_CARPET_13",
+    "item_id": 42116,
+    "has_item": false
+  },
+  {
+    "slot_num": 254,
+    "slot_name": "ADD_CARPET_14",
+    "item_id": 42120,
+    "has_item": false
+  },
+  {
+    "slot_num": 255,
+    "slot_name": "ADD_CARPET_15",
+    "item_id": 42124,
+    "has_item": false
+  }
+]

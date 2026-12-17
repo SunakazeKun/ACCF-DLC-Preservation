@@ -5,6 +5,7 @@
 *.md eol=lf
 *.yml eol=lf
 *.json eol=lf
+*.py eol=lf
 
 *.bin binary
 *.bmg binary
