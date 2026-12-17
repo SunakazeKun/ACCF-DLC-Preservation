@@ -8,6 +8,10 @@ import json
 # Replacements
 ########################################################################################################################
 
+def compile_insertion_pattern(identifier: str):
+    return re.compile(rf'(<!--\s*start_{identifier}\s*-->)\s*([\s\S]*?)\s*(<!--\s*end_{identifier}\s*-->)')
+
+
 def make_items_insertion() -> str:
     info = read_json("items/_info.json")
 
@@ -32,9 +36,122 @@ def make_items_insertion() -> str:
     return insertion
 
 
+def make_design_infos_insertion() -> str:
+    info = read_json("designs/_info.json")
+
+    insertion = ("| Descriptive name | Preview | Texture | Style | Type | Region | Binaries |\n"
+                 "|------------------|:-------:|:-------:|-------|------|--------|----------|\n")
+
+    for entry in info:
+        label = entry["label"]
+        description = entry["description"]
+        type_ = entry["type"]
+
+        region_elem = get_region_text(entry["region"])
+        style_elem = get_dsn_style_text(entry["style"])
+        type_elem = get_dsn_type_text(type_)
+
+        preview_elem = f'![Preview](designs/{label}.preview.png)' if type_ == "pro" else ""
+        texture_elem = f'![Texture](designs/{label}.texture.png)'
+        bin_elems = []
+
+        for language_kind, file_exists in entry["files"].items():
+            language_text = get_language_text(language_kind)
+
+            if file_exists:
+                bin_elems.append(f'[{language_text}](designs/{label}_{language_kind}.pat)')
+            else:
+                bin_elems.append(f'**{language_text.upper()} MISSING**')
+
+        insertion += (f'| {description} | {preview_elem} | {texture_elem} | {style_elem} | {type_elem} '
+                      f'| {region_elem} | {", ".join(bin_elems)} |\n')
+
+    return insertion
+
+
+def make_design_names_insertion() -> str:
+    info = read_json("designs/_info.json")
+
+    insertion = ("| Descriptive name | English | German | Italian | Spanish | French | Japanese | Korean |\n"
+                 "|------------------|---------|--------|---------|---------|--------|----------|--------|\n")
+
+    for entry in info:
+        description = entry["description"]
+        name_elems = ["**n/a**"] * 7
+
+        for language_kind, name in entry["names"].items():
+            name_elem = f'``{name}``' if name is not None else "**MISSING**"
+
+            match language_kind:
+                case "us" | "en":
+                    name_elems[0] = name_elem
+                case "mx" | "es":
+                    name_elems[3] = name_elem
+                case "qc" | "fr":
+                    name_elems[4] = name_elem
+                case "de":
+                    name_elems[1] = name_elem
+                case "it":
+                    name_elems[2] = name_elem
+                case "jp":
+                    name_elems[5] = name_elem
+                case "kr":
+                    name_elems[6] = name_elem
+                case _:
+                    raise ValueError(f"Unknown language type: {language_kind}")
+
+        insertion += f'| {description} | {" | ".join(name_elems)} |\n'
+
+    return insertion
+
+
+# ======================================================================================================================
+
 def read_json(file_path: str | Path) -> list | dict:
     with open(file_path, "r", encoding="utf-8") as f:
         return json.load(f)
+
+
+def get_region_text(kind: str) -> str:
+    match kind:
+        case "us":
+            return "North America"
+        case "eu":
+            return "Europe/Australia"
+        case "jp":
+            return "Japan"
+        case "kr":
+            return "Korea"
+
+    raise ValueError(f'Unknown region type: {kind}')
+
+
+def get_language_text(kind: str) -> str:
+    match kind:
+        case "us" | "en":
+            return "English"
+        case "mx" | "es":
+            return "Spanish"
+        case "qc" | "fr":
+            return "French"
+        case "de":
+            return "German"
+        case "it":
+            return "Italian"
+        case "jp":
+            return "Japanese"
+        case "kr":
+            return "Korean"
+
+    raise ValueError(f'Unknown language type: {kind}')
+
+
+def get_dsn_style_text(kind: str) -> str:
+    return kind.capitalize()
+
+
+def get_dsn_type_text(kind: str) -> str:
+    return kind.capitalize()
 
 
 ########################################################################################################################
@@ -42,10 +159,13 @@ def read_json(file_path: str | Path) -> list | dict:
 ########################################################################################################################
 
 INSERTION_INFO = [
-    (make_items_insertion(), re.compile(r'(<!--\s*start_items\s*-->)\s*([\s\S]*?)\s*(<!--\s*end_items\s*-->)'))
+    (make_items_insertion(),        compile_insertion_pattern("items")),
+    (make_design_infos_insertion(), compile_insertion_pattern("design_infos")),
+    (make_design_names_insertion(), compile_insertion_pattern("design_names")),
 ]
 MARKDOWN_FILES = [
     Path("ITEMS.md"),
+    Path("DESIGNS.md"),
 ]
 
 

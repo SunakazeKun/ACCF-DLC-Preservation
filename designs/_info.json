@@ -1,0 +1,187 @@
+[
+  {
+    "label": "mayors_flag",
+    "description": "Mayor's flag",
+    "region": "us",
+    "style": "strange",
+    "type": "standard",
+    "indices": [
+      1,
+      3
+    ],
+    "names": {
+      "us": "Mayor's flag",
+      "mx": "bandera Alcalde",
+      "qc": null
+    },
+    "files": {
+      "us": true,
+      "mx": true,
+      "qc": false
+    }
+  },
+  {
+    "label": "guards_uniform",
+    "description": "Guard's uniform",
+    "region": "us",
+    "style": "cool",
+    "type": "pro",
+    "indices": [
+      2
+    ],
+    "names": {
+      "us": "guard's uniform",
+      "mx": "uniforme guardia",
+      "qc": null
+    },
+    "files": {
+      "us": true,
+      "mx": true,
+      "qc": false
+    }
+  },
+  {
+    "label": "flamenco_dress",
+    "description": "Flamenco dress",
+    "region": "eu",
+    "style": "gaudy",
+    "type": "pro",
+    "indices": [
+      1
+    ],
+    "names": {
+      "en": "flamenco dress",
+      "de": "Flamenco-Dress",
+      "it": "veste flamenco",
+      "es": "traje flamenco",
+      "fr": "tenue flamenco"
+    },
+    "files": {
+      "en": true,
+      "de": true,
+      "it": true,
+      "es": true,
+      "fr": true
+    }
+  },
+  {
+    "label": "dirndl_dress",
+    "description": "Dirndl dress",
+    "region": "eu",
+    "style": "cute",
+    "type": "pro",
+    "indices": [
+      2
+    ],
+    "names": {
+      "en": "dirndl dress",
+      "de": "Dirndl",
+      "it": "abito bavarese",
+      "es": "traje bávaro",
+      "fr": "robe bavaroise"
+    },
+    "files": {
+      "en": true,
+      "de": true,
+      "it": true,
+      "es": true,
+      "fr": true
+    }
+  },
+  {
+    "label": "student_uniform",
+    "description": "Student uniform",
+    "region": "jp",
+    "style": "refined",
+    "type": "pro",
+    "indices": [
+      1
+    ],
+    "names": {
+      "jp": "がくせいふく"
+    },
+    "files": {
+      "jp": true
+    }
+  },
+  {
+    "label": "red_chanchanko",
+    "description": "Red chanchanko",
+    "region": "jp",
+    "style": "gaudy",
+    "type": "pro",
+    "indices": [
+      2
+    ],
+    "names": {
+      "jp": "あかいちゃんちゃんこ"
+    },
+    "files": {
+      "jp": true
+    }
+  },
+  {
+    "label": "kintaro_apron",
+    "description": "Kintaro apron",
+    "region": "jp",
+    "style": "strange",
+    "type": "pro",
+    "indices": [
+      3
+    ],
+    "names": {
+      "jp": "きんたろうのはらがけ"
+    },
+    "files": {
+      "jp": true
+    }
+  },
+  {
+    "label": "victory_korea_shirt",
+    "description": "Victory Korea shirt",
+    "region": "kr",
+    "style": "cool",
+    "type": "pro",
+    "indices": [
+      1
+    ],
+    "names": {
+      "kr": "필승 코리아 티셔츠"
+    },
+    "files": {
+      "kr": true
+    }
+  },
+  {
+    "label": "colorful_hanbok",
+    "description": "Colorful hanbok",
+    "region": "kr",
+    "style": "subtle",
+    "type": "pro",
+    "indices": [
+      2
+    ],
+    "names": {
+      "kr": "색동 한복"
+    },
+    "files": {
+      "kr": true
+    }
+  },
+  {
+    "label": "hangul_shirt",
+    "description": "Hangul shirt",
+    "region": "kr",
+    "style": "striking",
+    "type": "pro",
+    "indices": [
+      3
+    ],
+    "names": {
+      "kr": "한글 티셔츠"
+    },
+    "files": {
+      "kr": true
+    }
+  }
+]

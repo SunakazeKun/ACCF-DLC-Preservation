@@ -1,33 +1,37 @@
 # Designs
 The table below details all 10 official DLC designs, including download links for preserved patterns and other key details:
 
-| Descriptive name    |                        Screenshot                        |                      Textures                      | Style    | Type     | Region           | Pattern files                                                                                                                                                                                                                      |
-|---------------------|:--------------------------------------------------------:|:--------------------------------------------------:|----------|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Mayor's flag        |                                                          |     ![Texture](images/texture_mayors_flag.png)     | Strange  | Standard | North America    | [English](designs/Mayor's%20flag%20US.pat), [Spanish](designs/Mayor's%20flag%20MX.pat), **FRENCH MISSING**                                                                                                                         |
-| Guard's uniform     |   ![Screenshot](images/screenshot_guards_uniform.png)    |   ![Texture](images/texture_guards_uniform.png)    | Cool     | Pro      | North America    | [English](designs/guard's%20uniform%20US.pat), [Spanish](designs/guard's%20uniform%20MX.pat), **FRENCH MISSING**                                                                                                                   |
-| Flamenco dress      |   ![Screenshot](images/screenshot_flamenco_dress.png)    |   ![Texture](images/texture_flamenco_dress.png)    | Gaudy    | Pro      | Europe/Australia | [English](designs/flamenco%20dress%20EN.pat), [German](designs/flamenco%20dress%20DE.pat), [Italian](designs/flamenco%20dress%20IT.pat), [Spanish](designs/flamenco%20dress%20ES.pat), [French](designs/flamenco%20dress%20FR.pat) |
-| Dirndl dress        |    ![Screenshot](images/screenshot_dirndl_dress.png)     |    ![Texture](images/texture_dirndl_dress.png)     | Cute     | Pro      | Europe/Australia | [English](designs/dirndl%20dress%20EN.pat), [German](designs/dirndl%20dress%20DE.pat), [Italian](designs/dirndl%20dress%20IT.pat), [Spanish](designs/dirndl%20dress%20ES.pat), [French](designs/dirndl%20dress%20FR.pat)           |
-| Student uniform     |   ![Screenshot](images/screenshot_student_uniform.png)   |   ![Texture](images/texture_student_uniform.png)   | Refined  | Pro      | Japan            | [Japanese](designs/student%20uniform.pat)                                                                                                                                                                                          |
-| Red chanchanko      |   ![Screenshot](images/screenshot_red_chanchanko.png)    |   ![Texture](images/texture_red_chanchanko.png)    | Gaudy    | Pro      | Japan            | [Japanese](designs/red%20chanchanko.pat)                                                                                                                                                                                           |
-| Kintaro apron       |    ![Screenshot](images/screenshot_kintaro_apron.png)    |    ![Texture](images/texture_kintaro_apron.png)    | Strange  | Pro      | Japan            | [Japanese](designs/Kintaro%20apron.pat)                                                                                                                                                                                            |
-| Victory Korea shirt | ![Screenshot](images/screenshot_victory_korea_shirt.png) | ![Texture](images/texture_victory_korea_shirt.png) | Cool     | Pro      | Korea            | [Korean](designs/Victory%20Korea%20shirt.pat)                                                                                                                                                                                      |
-| Colorful hanbok     |   ![Screenshot](images/screenshot_colorful_hanbok.png)   |   ![Texture](images/texture_colorful_hanbok.png)   | Subtle   | Pro      | Korea            | [Korean](designs/colorful%20hanbok.pat)                                                                                                                                                                                            |
-| Hangul shirt        |    ![Screenshot](images/screenshot_hangul_shirt.png)     |    ![Texture](images/texture_hangul_shirt.png)     | Striking | Pro      | Korea            | [Korean](designs/Hangul%20shirt.pat)                                                                                                                                                                                               |
+<!-- start_design_infos -->
+| Descriptive name | Preview | Texture | Style | Type | Region | Binaries |
+|------------------|:-------:|:-------:|-------|------|--------|----------|
+| Mayor's flag |  | ![Texture](designs/mayors_flag.texture.png) | Strange | Standard | North America | [English](designs/mayors_flag_us.pat), [Spanish](designs/mayors_flag_mx.pat), **FRENCH MISSING** |
+| Guard's uniform | ![Preview](designs/guards_uniform.preview.png) | ![Texture](designs/guards_uniform.texture.png) | Cool | Pro | North America | [English](designs/guards_uniform_us.pat), [Spanish](designs/guards_uniform_mx.pat), **FRENCH MISSING** |
+| Flamenco dress | ![Preview](designs/flamenco_dress.preview.png) | ![Texture](designs/flamenco_dress.texture.png) | Gaudy | Pro | Europe/Australia | [English](designs/flamenco_dress_en.pat), [German](designs/flamenco_dress_de.pat), [Italian](designs/flamenco_dress_it.pat), [Spanish](designs/flamenco_dress_es.pat), [French](designs/flamenco_dress_fr.pat) |
+| Dirndl dress | ![Preview](designs/dirndl_dress.preview.png) | ![Texture](designs/dirndl_dress.texture.png) | Cute | Pro | Europe/Australia | [English](designs/dirndl_dress_en.pat), [German](designs/dirndl_dress_de.pat), [Italian](designs/dirndl_dress_it.pat), [Spanish](designs/dirndl_dress_es.pat), [French](designs/dirndl_dress_fr.pat) |
+| Student uniform | ![Preview](designs/student_uniform.preview.png) | ![Texture](designs/student_uniform.texture.png) | Refined | Pro | Japan | [Japanese](designs/student_uniform_jp.pat) |
+| Red chanchanko | ![Preview](designs/red_chanchanko.preview.png) | ![Texture](designs/red_chanchanko.texture.png) | Gaudy | Pro | Japan | [Japanese](designs/red_chanchanko_jp.pat) |
+| Kintaro apron | ![Preview](designs/kintaro_apron.preview.png) | ![Texture](designs/kintaro_apron.texture.png) | Strange | Pro | Japan | [Japanese](designs/kintaro_apron_jp.pat) |
+| Victory Korea shirt | ![Preview](designs/victory_korea_shirt.preview.png) | ![Texture](designs/victory_korea_shirt.texture.png) | Cool | Pro | Korea | [Korean](designs/victory_korea_shirt_kr.pat) |
+| Colorful hanbok | ![Preview](designs/colorful_hanbok.preview.png) | ![Texture](designs/colorful_hanbok.texture.png) | Subtle | Pro | Korea | [Korean](designs/colorful_hanbok_kr.pat) |
+| Hangul shirt | ![Preview](designs/hangul_shirt.preview.png) | ![Texture](designs/hangul_shirt.texture.png) | Striking | Pro | Korea | [Korean](designs/hangul_shirt_kr.pat) |
+<!-- end_design_infos -->
 
 The following table provides the official localized names for each design across all applicable in-game languages:
 
-| Descriptive name    | English             | German             | Italian            | Spanish              | French             | Japanese       | Korean          |
-|---------------------|---------------------|--------------------|--------------------|----------------------|--------------------|----------------|-----------------|
-| Mayor's flag        | ``Mayor's flag``    | *n/a*              | *n/a*              | ``bandera Alcalde``  | **MISSING**        | *n/a*          | *n/a*           |
-| Guard's uniform     | ``guard's uniform`` | *n/a*              | *n/a*              | ``uniforme guardia`` | **MISSING**        | *n/a*          | *n/a*           |
-| Flamenco dress      | ``flamenco dress``  | ``Flamenco-Dress`` | ``veste flamenco`` | ``traje flamenco``   | ``tenue flamenco`` | *n/a*          | *n/a*           |
-| Dirndl dress        | ``dirndl dress``    | ``Dirndl``         | ``abito bavarese`` | ``traje bávaro``     | ``robe bavaroise`` | *n/a*          | *n/a*           |
-| Student uniform     | *n/a*               | *n/a*              | *n/a*              | *n/a*                | *n/a*              | ``がくせいふく``     | *n/a*           |
-| Red chanchanko      | *n/a*               | *n/a*              | *n/a*              | *n/a*                | *n/a*              | ``あかいちゃんちゃんこ`` | *n/a*           |
-| Kintaro apron       | *n/a*               | *n/a*              | *n/a*              | *n/a*                | *n/a*              | ``きんたろうのはらがけ`` | *n/a*           |
-| Victory Korea shirt | *n/a*               | *n/a*              | *n/a*              | *n/a*                | *n/a*              | *n/a*          | ``필승 코리아 티셔츠``  |
-| Colorful hanbok     | *n/a*               | *n/a*              | *n/a*              | *n/a*                | *n/a*              | *n/a*          | ``색동 한복``       |
-| Hangul shirt        | *n/a*               | *n/a*              | *n/a*              | *n/a*                | *n/a*              | *n/a*          | ``한글 티셔츠``      |
+<!-- start_design_names -->
+| Descriptive name | English | German | Italian | Spanish | French | Japanese | Korean |
+|------------------|---------|--------|---------|---------|--------|----------|--------|
+| Mayor's flag | ``Mayor's flag`` | **n/a** | **n/a** | ``bandera Alcalde`` | **MISSING** | **n/a** | **n/a** |
+| Guard's uniform | ``guard's uniform`` | **n/a** | **n/a** | ``uniforme guardia`` | **MISSING** | **n/a** | **n/a** |
+| Flamenco dress | ``flamenco dress`` | ``Flamenco-Dress`` | ``veste flamenco`` | ``traje flamenco`` | ``tenue flamenco`` | **n/a** | **n/a** |
+| Dirndl dress | ``dirndl dress`` | ``Dirndl`` | ``abito bavarese`` | ``traje bávaro`` | ``robe bavaroise`` | **n/a** | **n/a** |
+| Student uniform | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | ``がくせいふく`` | **n/a** |
+| Red chanchanko | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | ``あかいちゃんちゃんこ`` | **n/a** |
+| Kintaro apron | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | ``きんたろうのはらがけ`` | **n/a** |
+| Victory Korea shirt | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | ``필승 코리아 티셔츠`` |
+| Colorful hanbok | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | ``색동 한복`` |
+| Hangul shirt | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | **n/a** | ``한글 티셔츠`` |
+<!-- end_design_names -->
 
 ## Authenticity
 To guarantee the integrity of the preserved designs, all pattern data dumped from save files is verified manually. Because custom patterns can easily be recreated or modified in-game, a design is only classified as authentic if it meets specific technical criteria that cannot be replicated through normal gameplay:
