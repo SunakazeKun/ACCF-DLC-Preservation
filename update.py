@@ -113,8 +113,43 @@ def make_design_names_insertion() -> str:
     return insertion
 
 
+def make_regional_letters_insertion(region: str) -> str:
+    languages = get_region_languages(region)
+
+    table_headings = [f'{get_language_text(l)} (``{l}``)' for l in languages]
+    table_dividers = [":" + ("-" * len(h)) + ":" for h in table_headings]
+
+    insertion = (f'| Index | Item | {" | ".join(table_headings)} |\n'
+                 f'|:-----:|------|{"|".join(table_dividers)}|\n')
+
+    for entry in sorted(filter(lambda e: e["region"] == region, LETTERS_INFO), key=lambda e: e["index"]):
+        label = entry["label"]
+        index = entry["index"]
+        description = entry["description"]
+        confirmed = entry["confirmed"]
+
+        index_elem = str(index) if confirmed else f'({index})'
+        lang_elems = []
+
+        for language_kind in languages:
+            progress = entry["languages"][language_kind]
+
+            match progress:
+                case "missing":
+                    lang_elems.append("❌")
+                case "pictured":
+                    lang_elems.append(f'[🚧](letters/{region}_{index:02}_{language_kind}_{label}.jpg)')
+                case "dumped":
+                    lang_elems.append(f'[✔️](letters/{region}_{index:02}_{language_kind}_{label}.json)')
+                case _:
+                    lang_elems.append("*n/a*")
+
+        insertion += f'| {index_elem} | {description} | {" | ".join(lang_elems)} |\n'
+
+    return insertion
 
 
+# ======================================================================================================================
 
 def get_region_text(kind: str) -> str:
     match kind:
@@ -126,6 +161,20 @@ def get_region_text(kind: str) -> str:
             return "Japan"
         case "k":
             return "Korea"
+
+    raise ValueError(f'Unknown region type: {kind}')
+
+
+def get_region_languages(kind: str) -> list[str]:
+    match kind:
+        case "e":
+            return ["us", "mx", "qc"]
+        case "p":
+            return ["en", "de", "it", "es", "fr"]
+        case "j":
+            return ["jp"]
+        case "k":
+            return ["kr"]
 
     raise ValueError(f'Unknown region type: {kind}')
 
@@ -166,10 +215,15 @@ INSERTION_INFO = [
     (make_items_insertion(),               compile_insertion_pattern("items")),
     (make_design_infos_insertion(),        compile_insertion_pattern("design_infos")),
     (make_design_names_insertion(),        compile_insertion_pattern("design_names")),
+    (make_regional_letters_insertion("e"), compile_insertion_pattern("regional_letters_e")),
+    (make_regional_letters_insertion("p"), compile_insertion_pattern("regional_letters_p")),
+    (make_regional_letters_insertion("j"), compile_insertion_pattern("regional_letters_j")),
+    (make_regional_letters_insertion("k"), compile_insertion_pattern("regional_letters_k")),
 ]
 MARKDOWN_FILES = [
     Path("ITEMS.md"),
     Path("DESIGNS.md"),
+    Path("LETTERS.md"),
 ]
 
 
