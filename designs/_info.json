@@ -2,7 +2,7 @@
   {
     "label": "mayors_flag",
     "description": "Mayor's flag",
-    "region": "us",
+    "region": "e",
     "style": "strange",
     "type": "standard",
     "indices": [
@@ -23,7 +23,7 @@
   {
     "label": "guards_uniform",
     "description": "Guard's uniform",
-    "region": "us",
+    "region": "e",
     "style": "cool",
     "type": "pro",
     "indices": [
@@ -43,7 +43,7 @@
   {
     "label": "flamenco_dress",
     "description": "Flamenco dress",
-    "region": "eu",
+    "region": "p",
     "style": "gaudy",
     "type": "pro",
     "indices": [
@@ -67,7 +67,7 @@
   {
     "label": "dirndl_dress",
     "description": "Dirndl dress",
-    "region": "eu",
+    "region": "p",
     "style": "cute",
     "type": "pro",
     "indices": [
@@ -91,7 +91,7 @@
   {
     "label": "student_uniform",
     "description": "Student uniform",
-    "region": "jp",
+    "region": "j",
     "style": "refined",
     "type": "pro",
     "indices": [
@@ -107,7 +107,7 @@
   {
     "label": "red_chanchanko",
     "description": "Red chanchanko",
-    "region": "jp",
+    "region": "j",
     "style": "gaudy",
     "type": "pro",
     "indices": [
@@ -123,7 +123,7 @@
   {
     "label": "kintaro_apron",
     "description": "Kintaro apron",
-    "region": "jp",
+    "region": "j",
     "style": "strange",
     "type": "pro",
     "indices": [
@@ -139,7 +139,7 @@
   {
     "label": "victory_korea_shirt",
     "description": "Victory Korea shirt",
-    "region": "kr",
+    "region": "k",
     "style": "cool",
     "type": "pro",
     "indices": [
@@ -155,7 +155,7 @@
   {
     "label": "colorful_hanbok",
     "description": "Colorful hanbok",
-    "region": "kr",
+    "region": "k",
     "style": "subtle",
     "type": "pro",
     "indices": [
@@ -171,7 +171,7 @@
   {
     "label": "hangul_shirt",
     "description": "Hangul shirt",
-    "region": "kr",
+    "region": "k",
     "style": "striking",
     "type": "pro",
     "indices": [

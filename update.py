@@ -4,6 +4,20 @@ import re
 import json
 
 
+def read_json(file_path: str | Path) -> list | dict:
+    with open(file_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+########################################################################################################################
+# Distribution infos
+########################################################################################################################
+
+ITEMS_INFO   = read_json("items/_info.json")
+DESIGNS_INFO = read_json("designs/_info.json")
+LETTERS_INFO = read_json("letters/_info.json")
+
+
 ########################################################################################################################
 # Replacements
 ########################################################################################################################
@@ -13,12 +27,10 @@ def compile_insertion_pattern(identifier: str):
 
 
 def make_items_insertion() -> str:
-    info = read_json("items/_info.json")
-
     insertion = ("| Slot ID | Slot name | Tokenized ID | Image | Item name | Binary |\n"
                  "|:-------:|-----------|:------------:|:-----:|-----------|--------|\n")
 
-    for entry in sorted(info, key=lambda e: e["slot_num"]):
+    for entry in sorted(ITEMS_INFO, key=lambda e: e["slot_num"]):
         slot_num = entry["slot_num"]
         slot_name = entry["slot_name"]
         item_id = entry["item_id"]
@@ -37,12 +49,10 @@ def make_items_insertion() -> str:
 
 
 def make_design_infos_insertion() -> str:
-    info = read_json("designs/_info.json")
-
     insertion = ("| Descriptive name | Preview | Texture | Style | Type | Region | Binaries |\n"
                  "|------------------|:-------:|:-------:|-------|------|--------|----------|\n")
 
-    for entry in info:
+    for entry in DESIGNS_INFO:
         label = entry["label"]
         description = entry["description"]
         type_ = entry["type"]
@@ -70,12 +80,10 @@ def make_design_infos_insertion() -> str:
 
 
 def make_design_names_insertion() -> str:
-    info = read_json("designs/_info.json")
-
     insertion = ("| Descriptive name | English | German | Italian | Spanish | French | Japanese | Korean |\n"
                  "|------------------|---------|--------|---------|---------|--------|----------|--------|\n")
 
-    for entry in info:
+    for entry in DESIGNS_INFO:
         description = entry["description"]
         name_elems = ["**n/a**"] * 7
 
@@ -105,22 +113,18 @@ def make_design_names_insertion() -> str:
     return insertion
 
 
-# ======================================================================================================================
 
-def read_json(file_path: str | Path) -> list | dict:
-    with open(file_path, "r", encoding="utf-8") as f:
-        return json.load(f)
 
 
 def get_region_text(kind: str) -> str:
     match kind:
-        case "us":
+        case "e":
             return "North America"
-        case "eu":
+        case "p":
             return "Europe/Australia"
-        case "jp":
+        case "j":
             return "Japan"
-        case "kr":
+        case "k":
             return "Korea"
 
     raise ValueError(f'Unknown region type: {kind}')
@@ -159,9 +163,9 @@ def get_dsn_type_text(kind: str) -> str:
 ########################################################################################################################
 
 INSERTION_INFO = [
-    (make_items_insertion(),        compile_insertion_pattern("items")),
-    (make_design_infos_insertion(), compile_insertion_pattern("design_infos")),
-    (make_design_names_insertion(), compile_insertion_pattern("design_names")),
+    (make_items_insertion(),               compile_insertion_pattern("items")),
+    (make_design_infos_insertion(),        compile_insertion_pattern("design_infos")),
+    (make_design_names_insertion(),        compile_insertion_pattern("design_names")),
 ]
 MARKDOWN_FILES = [
     Path("ITEMS.md"),
