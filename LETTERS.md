@@ -150,7 +150,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (1) | Red Pikmin | [🚧](letters/j_01_jp_red_pikmin.jpg) |
 | (2) | Top | [🚧](letters/j_02_jp_top.jpg) |
 | (3) | Chocolate heart | [🚧](letters/j_03_jp_chocolate_heart.jpg) |
-| (4) | Girl's day updo | [🚧](letters/j_04_jp_girls_day_updo.jpg) |
+| (4) | Girl's Day updo | [🚧](letters/j_04_jp_girls_day_updo.jpg) |
 | (5) | Tokonoma | [🚧](letters/j_05_jp_tokonoma.jpg) |
 | (6) | Student cap | [🚧](letters/j_06_jp_student_cap.jpg) |
 | (7) | Carp banner | [🚧](letters/j_07_jp_carp_banner.jpg) |
@@ -163,7 +163,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (14) | Anniversary cake | ❌ |
 | (15) | Festive wreath | ❌ |
 | (16) | Hagoita | ❌ |
-| (17) | Girl's day updo | ❌ |
+| (17) | Girl's Day updo | ❌ |
 | (18) | Emperor's cap | ❌ |
 | (19) | Blossom lantern | ❌ |
 | (20) | Kintaro wig | [🚧](letters/j_20_jp_kintaro_wig.jpg) |

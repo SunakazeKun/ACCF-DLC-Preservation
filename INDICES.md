@@ -22,7 +22,7 @@ and marked in parentheses.
 | 1 | (Shamrock hat) | (Red Pikmin) | (Red Pikmin) | (Flower bouquet) |
 | 2 | (Red Pikmin) | (Shamrock hat) | (Top) | (Wii locker) |
 | 3 | (Nintendo DSi B) | (Nintendo DSi W) | (Chocolate heart) | (Kimbap plate) |
-| 4 | (1,000 Bells) | (Flamenco hat) | (Girl's day updo) | (School cap) |
+| 4 | (1,000 Bells) | (Flamenco hat) | (Girl's Day updo) | (School cap) |
 | 5 | (Bus model) | (Bus model) | (Tokonoma) | (White school cap) |
 | 6 |  | (Green headgear) | (Student cap) | (Red horned hat) |
 | 7 | (Hot dog hat) | (Sand castle) | (Carp banner) | (Samgyetang bowl) |
@@ -35,7 +35,7 @@ and marked in parentheses.
 | 14 | (Anniversary cake) | (Wii locker) | (Anniversary cake) | (Golden bed) |
 | 15 | (Shopping cart) | (Anniversary cake) | (Festive wreath) | (Anniversary cake) |
 | 16 | (Nintendo DS Lite) | Festive wreath | (Hagoita) | (Golden chair) |
-| 17 | (Snowman head) | Tam o'shanter | (Girl's day updo) | (Golden dresser) |
+| 17 | (Snowman head) | Tam o'shanter | (Girl's Day updo) | (Golden dresser) |
 | 18 | Fedora chair | (Pavé clock) | (Emperor's cap) | (Golden table) |
 | 19 | (Cupid bench) | Egg TV | (Blossom lantern) | (Golden closet) |
 | 20 | Wildflower floor | (Gracie dresser) | (Kintaro wig) | (Golden wallpaper) |

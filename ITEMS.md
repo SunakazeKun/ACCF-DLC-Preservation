@@ -68,7 +68,7 @@ unique inventory ID and its American English name.
 | 48 | ``ADD_EXCAP_00`` | ``AEB0h`` | ![Red Pikmin](items/red_pikmin.webp) | Red Pikmin | [Download](items/red_pikmin.bitm) |
 | 49 | ``ADD_EXCAP_01`` | ``AEB4h`` | ![Blue Pikmin](items/blue_pikmin.webp) | Blue Pikmin | [Download](items/blue_pikmin.bitm) |
 | 50 | ``ADD_EXCAP_02`` | ``AEB8h`` | ![Yellow Pikmin](items/yellow_pikmin.webp) | Yellow Pikmin | [Download](items/yellow_pikmin.bitm) |
-| 51 | ``ADD_EXCAP_03`` | ``AEBCh`` | ![Girl's day updo](items/girls_day_updo.webp) | Girl's day updo | [Download](items/girls_day_updo.bitm) |
+| 51 | ``ADD_EXCAP_03`` | ``AEBCh`` | ![Girl's Day updo](items/girls_day_updo.webp) | Girl's Day updo | [Download](items/girls_day_updo.bitm) |
 | 52 | ``ADD_EXCAP_04`` | ``AEC0h`` | ![Green headgear](items/green_headgear.webp) | Green headgear | [Download](items/green_headgear.bitm) |
 | 53 | ``ADD_EXCAP_05`` | ``AEC4h`` | ![Red headgear](items/red_headgear.webp) | Red headgear | [Download](items/red_headgear.bitm) |
 | 54 | ``ADD_EXCAP_06`` | ``AEC8h`` | ![Snowman head](items/snowman_head.webp) | Snowman head | [Download](items/snowman_head.bitm) |
