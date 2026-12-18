@@ -204,6 +204,56 @@ def make_letter_indices_insertion():
     return insertion
 
 
+def make_simple_stats_insertion():
+    insertion = ("| Category | Progress | Percentage |\n"
+                 "|----------|:--------:|:----------:|\n")
+
+    def append(category: str, curr: int, goal: int):
+        nonlocal insertion
+        insertion += f'| {category} | {curr}/{goal} | {(curr / goal) * 100:.2f}% |\n'
+
+    append("Items", *__count_items())
+    append("Designs", *__count_designs())
+    append("Letters", *__count_letters())
+
+    return insertion
+
+
+def __count_items() -> tuple[int, int]:
+    curr = sum(1 if e["has_item"] else 0 for e in ITEMS_INFO)
+    goal = 94
+
+    return curr, goal
+
+
+def __count_designs() -> tuple[int, int]:
+    curr = 0
+    goal = 0
+
+    for entry in DESIGNS_INFO:
+        goal += len(entry["files"])
+
+        for dumped in entry["files"].values():
+            if dumped:
+                curr += 1
+
+    return curr, goal
+
+
+def __count_letters() -> tuple[int, int]:
+    curr = 0
+    goal = 0
+
+    for entry in LETTERS_INFO:
+        goal += len(entry["languages"])
+
+        for progress in entry["languages"].values():
+            if progress in ["dumped", "pictured"]:
+                curr += 1
+
+    return curr, goal
+
+
 # ======================================================================================================================
 
 def get_region_text(kind: str) -> str:
@@ -276,12 +326,14 @@ INSERTION_INFO = [
     (make_regional_letters_insertion("k"), compile_insertion_pattern("regional_letters_k")),
     (make_design_indices_insertion(),      compile_insertion_pattern("design_indices")),
     (make_letter_indices_insertion(),      compile_insertion_pattern("letter_indices")),
+    (make_simple_stats_insertion(),        compile_insertion_pattern("simple_stats")),
 ]
 MARKDOWN_FILES = [
     Path("ITEMS.md"),
     Path("DESIGNS.md"),
     Path("LETTERS.md"),
     Path("INDICES.md"),
+    Path("README.md"),
 ]
 
 

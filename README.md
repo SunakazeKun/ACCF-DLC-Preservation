@@ -15,6 +15,14 @@ your save data. Feel free to reach out [on my Discord server](https://discord.gg
 preservation effort. Huge thanks in advance!**
 
 ## Preservation results
+<!-- start_simple_stats -->
+| Category | Progress | Percentage |
+|----------|:--------:|:----------:|
+| Items | 94/94 | 100.00% |
+| Designs | 20/22 | 90.91% |
+| Letters | 206/528 | 39.02% |
+<!-- end_simple_stats -->
+
 - [Letters](LETTERS.md): All letters received from Nintendo and their preservation status.
 - [Designs](DESIGNS.md): Every DLC design and downloadable ``.pat`` files of preserved designs.
 - [Items](ITEMS.md): Information on all 94 fully-preserved official DLC items, including unreleased ones.
