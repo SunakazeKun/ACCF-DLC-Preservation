@@ -149,6 +149,61 @@ def make_regional_letters_insertion(region: str) -> str:
     return insertion
 
 
+def make_design_indices_insertion():
+    order = ["e", "p", "j", "k"]
+
+    table_headings = list(map(get_region_text, order))
+    table_dividers = ["-" * (2 + len(h)) for h in table_headings]
+
+    insertion = (f'| Index | {" | ".join(table_headings)} |\n'
+                 f'|:-----:|{"|".join(table_dividers)}|\n')
+
+    max_index = max(max(e["indices"]) for e in DESIGNS_INFO)
+    table_rows = [["" for _ in order] for _ in range(max_index)]
+
+    for entry in DESIGNS_INFO:
+        column = order.index(entry["region"])
+
+        for index in entry["indices"]:
+            row = index - 1
+            cell = entry["description"]
+
+            table_rows[row][column] = cell
+
+    for i, table_row in enumerate(table_rows, start=1):
+        insertion += f'| {i} | {" | ".join(table_row)} |\n'
+
+    return insertion
+
+
+def make_letter_indices_insertion():
+    order = ["e", "p", "j", "k"]
+
+    table_headings = list(map(get_region_text, order))
+    table_dividers = ["-" * (2 + len(h)) for h in table_headings]
+
+    insertion = (f'| Index | {" | ".join(table_headings)} |\n'
+                 f'|:-----:|{"|".join(table_dividers)}|\n')
+
+    max_index = max(e["index"] for e in LETTERS_INFO)
+    table_rows = [["" for _ in order] for _ in range(max_index)]
+
+    for entry in LETTERS_INFO:
+        column = order.index(entry["region"])
+        row = entry["index"] - 1
+        cell = entry["description"]
+
+        if not entry["confirmed"]:
+            cell = "(" + cell + ")"
+
+        table_rows[row][column] = cell
+
+    for i, table_row in enumerate(table_rows, start=1):
+        insertion += f'| {i} | {" | ".join(table_row)} |\n'
+
+    return insertion
+
+
 # ======================================================================================================================
 
 def get_region_text(kind: str) -> str:
@@ -219,11 +274,14 @@ INSERTION_INFO = [
     (make_regional_letters_insertion("p"), compile_insertion_pattern("regional_letters_p")),
     (make_regional_letters_insertion("j"), compile_insertion_pattern("regional_letters_j")),
     (make_regional_letters_insertion("k"), compile_insertion_pattern("regional_letters_k")),
+    (make_design_indices_insertion(),      compile_insertion_pattern("design_indices")),
+    (make_letter_indices_insertion(),      compile_insertion_pattern("letter_indices")),
 ]
 MARKDOWN_FILES = [
     Path("ITEMS.md"),
     Path("DESIGNS.md"),
     Path("LETTERS.md"),
+    Path("INDICES.md"),
 ]
 
 
