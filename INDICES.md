@@ -22,9 +22,9 @@ and marked in parentheses.
 | 1 | (Shamrock hat) | (Red Pikmin) | (Red Pikmin) | (Flower bouquet) |
 | 2 | (Red Pikmin) | (Shamrock hat) | (Top) | (Wii locker) |
 | 3 | (Nintendo DSi B) | (Nintendo DSi W) | (Chocolate heart) | (Kimbap plate) |
-| 4 | (1,000 Bells) | (Flamenco hat) | (Girl's Day updo) | (School cap) |
-| 5 | (Bus model) | (Bus model) | (Tokonoma) | (White school cap) |
-| 6 |  | (Green headgear) | (Student cap) | (Red horned hat) |
+| 4 | (1,000 Bells) | (Flamenco hat) | (Girl's Day updo) | (School cap / white school cap) |
+| 5 | (Bus model) | (Bus model) | (Tokonoma) | (Red horned hat) |
+| 6 |  | (Green headgear) | (Student cap) | (Life ring) |
 | 7 | (Hot dog hat) | (Sand castle) | (Carp banner) | (Samgyetang bowl) |
 | 8 | (Dolphin model) | (Eiffel Tower) | (Ghost umbrella) | (Shaved ice lamp) |
 | 9 | (Ladder shades) | (GameCube dresser) | (Morning glory) | (White police cap) |

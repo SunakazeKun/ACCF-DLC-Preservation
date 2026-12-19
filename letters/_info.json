@@ -1983,7 +1983,7 @@
   },
   {
     "label": "school_cap",
-    "description": "School cap",
+    "description": "School cap / white school cap",
     "region": "k",
     "index": 4,
     "confirmed": false,
@@ -1992,23 +1992,23 @@
     }
   },
   {
-    "label": "white_school_cap",
-    "description": "White school cap",
+    "label": "red_horned_hat",
+    "description": "Red horned hat",
     "region": "k",
     "index": 5,
     "confirmed": false,
     "languages": {
-      "kr": "missing"
+      "kr": "dumped"
     }
   },
   {
-    "label": "red_horned_hat",
-    "description": "Red horned hat",
+    "label": "life_ring",
+    "description": "Life ring",
     "region": "k",
     "index": 6,
     "confirmed": false,
     "languages": {
-      "kr": "dumped"
+      "kr": "missing"
     }
   },
   {

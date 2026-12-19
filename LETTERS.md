@@ -211,9 +211,9 @@ During the preservation process, a couple uncertainties have been identified:
 | (1) | Flower bouquet | [✔️](letters/k_01_kr_flower_bouquet.json) |
 | (2) | Wii locker | [✔️](letters/k_02_kr_wii_locker.json) |
 | (3) | Kimbap plate | [✔️](letters/k_03_kr_kimbap_plate.json) |
-| (4) | School cap | [✔️](letters/k_04_kr_school_cap.json) |
-| (5) | White school cap | ❌ |
-| (6) | Red horned hat | [✔️](letters/k_06_kr_red_horned_hat.json) |
+| (4) | School cap / white school cap | [✔️](letters/k_04_kr_school_cap.json) |
+| (5) | Red horned hat | [✔️](letters/k_05_kr_red_horned_hat.json) |
+| (6) | Life ring | ❌ |
 | (7) | Samgyetang bowl | [🚧](letters/k_07_kr_samgyetang_bowl.jpg) |
 | (8) | Shaved ice lamp | ❌ |
 | (9) | White police cap | [✔️](letters/k_09_kr_white_police_cap.json) |
