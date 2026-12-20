@@ -1,0 +1,32 @@
+[
+  {
+    "region": "e",
+    "version": 311295601,
+    "count": 462,
+    "notes": "August 2011 or earlier; last version available on NWCS."
+  },
+  {
+    "region": "p",
+    "version": 275704685,
+    "count": 726,
+    "notes": "Initial release."
+  },
+  {
+    "region": "p",
+    "version": 311295601,
+    "count": 742,
+    "notes": "August 2011 or earlier; last version available on NWCS."
+  },
+  {
+    "region": "j",
+    "version": 311295601,
+    "count": 62,
+    "notes": "August 2011 or earlier; last version available on NWCS."
+  },
+  {
+    "region": "k",
+    "version": 311295601,
+    "count": 160,
+    "notes": "August 2011 or earlier; last version available on NWCS."
+  }
+]
