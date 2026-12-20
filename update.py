@@ -13,9 +13,10 @@ def read_json(file_path: str | Path) -> list | dict:
 # Distribution infos
 ########################################################################################################################
 
-ITEMS_INFO   = read_json("items/_info.json")
-DESIGNS_INFO = read_json("designs/_info.json")
-LETTERS_INFO = read_json("letters/_info.json")
+ITEMS_INFO      = read_json("items/_info.json")
+DESIGNS_INFO    = read_json("designs/_info.json")
+LETTERS_INFO    = read_json("letters/_info.json")
+BLACKLISTS_INFO = read_json("blacklists/_info.json")
 
 
 ########################################################################################################################
@@ -204,6 +205,24 @@ def make_letter_indices_insertion():
     return insertion
 
 
+def make_regional_blacklists_insertion(region: str) -> str:
+    insertion = ("| Version | Expressions | Text file | Binary file | Notes |\n"
+                 "|:-------:|-------------|:---------:|:-----------:|-------|\n")
+
+    for entry in sorted(filter(lambda e: e["region"] == region, BLACKLISTS_INFO), key=lambda e: e["version"]):
+        region = entry["region"]
+        version = entry["version"]
+        count = entry["count"]
+        notes = entry["notes"]
+
+        txt_file_elem = f'[View .txt](blacklists/{region}_{version}.txt)'
+        raw_file_elem = f'[Download .dat](blacklists/{region}_{version}.dat)'
+
+        insertion += f'| {version} | {count} | {txt_file_elem} | {raw_file_elem} | {notes} |\n'
+
+    return insertion
+
+
 def make_simple_stats_insertion():
     insertion = ("| Category | Progress | Percentage |\n"
                  "|----------|:--------:|:----------:|\n")
@@ -326,6 +345,10 @@ INSERTION_INFO = [
     (make_regional_letters_insertion("k"), compile_insertion_pattern("regional_letters_k")),
     (make_design_indices_insertion(),      compile_insertion_pattern("design_indices")),
     (make_letter_indices_insertion(),      compile_insertion_pattern("letter_indices")),
+    (make_regional_blacklists_insertion("e"), compile_insertion_pattern("regional_blacklists_e")),
+    (make_regional_blacklists_insertion("p"), compile_insertion_pattern("regional_blacklists_p")),
+    (make_regional_blacklists_insertion("j"), compile_insertion_pattern("regional_blacklists_j")),
+    (make_regional_blacklists_insertion("k"), compile_insertion_pattern("regional_blacklists_k")),
     (make_simple_stats_insertion(),        compile_insertion_pattern("simple_stats")),
 ]
 MARKDOWN_FILES = [
@@ -333,6 +356,7 @@ MARKDOWN_FILES = [
     Path("DESIGNS.md"),
     Path("LETTERS.md"),
     Path("INDICES.md"),
+    Path("BLACKLISTS.md"),
     Path("README.md"),
 ]
 

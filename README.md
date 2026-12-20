@@ -27,6 +27,7 @@ preservation effort. Huge thanks in advance!**
 - [Designs](DESIGNS.md): Every DLC design and downloadable ``.pat`` files of preserved designs.
 - [Items](ITEMS.md): Information on all 94 fully-preserved official DLC items, including unreleased ones.
 - [Indices](INDICES.md): The known internal indices for all released design and item DLC packages.
+- [Blacklists](BLACKLISTS.md): Known revisions of word censorship lists for all four regional releases.
 - [Credits](CREDITS.md): Everyone who helped in making this preservation effort possible.
 
 ## What we need help finding
