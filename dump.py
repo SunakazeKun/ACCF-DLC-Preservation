@@ -205,48 +205,45 @@ def unpack_letter(save_data: bytes | bytearray, offset: int) -> dict | None:
 # ======================================================================================================================
 
 def decompress_lz10(data: bytes, offset: int) -> bytes:
-    if data[offset + 0] != 0x10:
-        raise TypeError("This isn't a LZ10-compressed file.")
+    len_out = unpack_from("<I", data, offset)[0]
 
-    dataLen = unpack_from("<I", data, offset)[0] >> 8
+    if len_out & 0xFF != 0x10:
+        raise TypeError("Buffer doesn't contain LZ10-compressed data")
 
-    out = bytearray(dataLen)
-    inPos, outPos = offset + 4, 0
+    len_out >>= 8
+    out = bytearray(len_out)
 
-    while dataLen > 0:
-        d = data[inPos]; inPos += 1
+    off_in = offset + 4
+    off_out = 0
+    block = 0
+    counter = 0
 
-        if d:
-            for i in range(8):
-                if d & 0x80:
-                    thing = get_u16(data, inPos); inPos += 2
+    while off_out < len_out:
+        if counter == 0:
+            block = data[off_in]
+            off_in += 1
+            counter = 8
 
-                    length = (thing >> 12) + 3
-                    offset = thing & 0xFFF
-                    windowOffset = outPos - offset - 1
+        b0 = data[off_in]
+        off_in += 1
 
-                    for j in range(length):
-                        out[outPos] = out[windowOffset]
-                        outPos += 1; windowOffset += 1; dataLen -= 1
+        if block & 0x80 != 0:
+            b1 = data[off_in]
+            off_in += 1
 
-                        if dataLen == 0:
-                            return bytes(out)
+            dist = ((b0 & 0xF) << 8) | b1
+            off_copy = off_out - dist - 1
+            len_copy = (b0 >> 4) + 3
 
-                else:
-                    out[outPos] = data[inPos]
-                    outPos += 1; inPos += 1; dataLen -= 1
-
-                    if dataLen == 0:
-                        return bytes(out)
-
-                d <<= 1
+            for i in range(len_copy):
+                out[off_out] = out[off_copy + i]
+                off_out += 1
         else:
-            for i in range(8):
-                out[outPos] = data[inPos]
-                outPos += 1; inPos += 1; dataLen -= 1
+            out[off_out] = b0
+            off_out += 1
 
-                if dataLen == 0:
-                    return bytes(out)
+        block <<= 1
+        counter -= 1
 
     return bytes(out)
 
