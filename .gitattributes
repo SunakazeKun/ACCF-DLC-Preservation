@@ -5,9 +5,11 @@
 *.md eol=lf
 *.yml eol=lf
 *.json eol=lf
+*.txt eol=lf
 *.py eol=lf
 
 *.bin binary
+*.dat binary
 *.bmg binary
 *.bitm binary
 *.pat binary

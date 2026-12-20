@@ -1,5 +1,4 @@
 .idea
 .private
 __pycache__
-*.py
-!update.py
+sandbox*.py
