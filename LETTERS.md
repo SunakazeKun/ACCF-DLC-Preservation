@@ -173,7 +173,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (24) | Sporty floor | ❌ |
 | (25) | Wii locker | ❌ |
 | (26) | Snowman head | ❌ |
-| (27) | Golden bed | ❌ |
+| (27) | Golden bed | [✔️](letters/j_27_jp_golden_bed.json) |
 | (28) | Golden chair | ❌ |
 | (29) | Golden dresser | ❌ |
 | (30) | Golden table | ❌ |
@@ -222,7 +222,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (12) | Red nose | ❌ |
 | (13) | Festive wreath | [✔️](letters/k_13_kr_festive_wreath.json) |
 | (14) | Golden bed | ❌ |
-| (15) | Anniversary cake | ❌ |
+| (15) | Anniversary cake | [✔️](letters/k_15_kr_anniversary_cake.json) |
 | (16) | Golden chair | ❌ |
 | (17) | Golden dresser | [✔️](letters/k_17_kr_golden_dresser.json) |
 | (18) | Golden table | [✔️](letters/k_18_kr_golden_table.json) |
