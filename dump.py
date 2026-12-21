@@ -53,6 +53,11 @@ SAVE_OFFSETS_PLAYER_STORED_LETTERS = [0x164838, 0x188238, 0x1ABC38, 0x1CF638]
 REGION_LABELS = ["j", "e", "p", "k"]
 LANGUAGE_LABELS = ["jp", "us", "mx", "qc", "en", "es", "fr", "it", "de", "kr"]
 
+IGNORE_LETTER_SENDERS = [
+    "conanac",
+    "RiiConnect24",
+    "WiiLink"
+]
 PAPER_NAMES = [
     "BUTTERFLY_PAPER", "AIRMAIL_PAPER", "NEW_YEARS_CARDS", "LACY_PAPER", "CLOUDY_PAPER", "PETAL_PAPER", "SNOWY_PAPER",
     "MAPLE_LEAF_PAPER", "LINED_PAPER", "NOTEBOOK_PAPER", "FLOWERY_PAPER", "POLKA_DOT_PAPER", "WEATHERED_PAPER",
@@ -180,6 +185,10 @@ def unpack_letter(save_data: bytes | bytearray, offset: int) -> dict | None:
     header = get_string16(raw_header, 0, 32)
     body   = get_string16(raw_body, 0, 192)
     footer = get_string16(raw_footer, 0, 32)
+
+    # Discard non-Nintendo DLC letters
+    if sender in IGNORE_LETTER_SENDERS:
+        return None
 
     if name_pos != 255:
         header = header[:name_pos] + '\n' + header[name_pos:]
