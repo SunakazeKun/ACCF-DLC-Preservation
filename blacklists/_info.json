@@ -1,32 +1,74 @@
 [
   {
     "region": "e",
-    "version": 311295601,
+    "timestamp": 275704685,
+    "count": 158,
+    "notes": "Default file from the game's disc."
+  },
+  {
+    "region": "e",
+    "timestamp": 306889202,
+    "count": 460,
+    "notes": ""
+  },
+  {
+    "region": "e",
+    "timestamp": 308358001,
+    "count": 461,
+    "notes": ""
+  },
+  {
+    "region": "e",
+    "timestamp": 308962801,
+    "count": 461,
+    "notes": ""
+  },
+  {
+    "region": "e",
+    "timestamp": 311295601,
     "count": 462,
-    "notes": "August 2011 or earlier; last version available on NWCS."
-  },
-  {
-    "region": "p",
-    "version": 275704685,
-    "count": 726,
-    "notes": "Initial release."
-  },
-  {
-    "region": "p",
-    "version": 311295601,
-    "count": 742,
-    "notes": "August 2011 or earlier; last version available on NWCS."
+    "notes": "Last version available on NWCS."
   },
   {
     "region": "j",
-    "version": 311295601,
+    "timestamp": 274526193,
+    "count": 45,
+    "notes": "Default file from the game's disc."
+  },
+  {
+    "region": "j",
+    "timestamp": 311295601,
     "count": 62,
-    "notes": "August 2011 or earlier; last version available on NWCS."
+    "notes": "Last version available on NWCS."
   },
   {
     "region": "k",
-    "version": 311295601,
+    "timestamp": 291423602,
+    "count": 183,
+    "notes": "Default file from the game's disc."
+  },
+  {
+    "region": "k",
+    "timestamp": 311295601,
     "count": 160,
-    "notes": "August 2011 or earlier; last version available on NWCS."
+    "notes": "Last version available on NWCS."
+  },
+  {
+    "region": "p",
+    "timestamp": 275704685,
+    "count": 726,
+    "notes": "Default file from the game's disc."
+  },
+  {
+    "region": "p",
+    "timestamp": 277862031,
+    "count": 726,
+    "notes": "Identical to the previous version."
+  },
+  {
+    "region": "p",
+    "timestamp": 311295601,
+    "count": 742,
+    "notes": "Last version available on NWCS."
   }
 ]

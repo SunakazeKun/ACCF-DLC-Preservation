@@ -145,11 +145,11 @@ def try_extract_dlc_blacklist_to_file(save_data: bytes | bytearray, out_folder: 
 
 
 def extract_blacklist_to_file(blacklist_data: bytes | bytearray, out_folder: Path, region: str):
-    version = get_u32(blacklist_data, 0x04)
+    timestamp = get_u32(blacklist_data, 0x04)
     text = decompress_lz10(blacklist_data, 0x20).decode("utf-16")
 
-    txt_file_path = out_folder / f'{region}_{version}.txt'
-    dat_file_path = out_folder / f'{region}_{version}.dat'
+    txt_file_path = out_folder / f'{region}_{timestamp}.txt'
+    dat_file_path = out_folder / f'{region}_{timestamp}.dat'
 
     txt_file_path.write_text(text, encoding="utf-8", newline='\n')
     dat_file_path.write_bytes(blacklist_data)

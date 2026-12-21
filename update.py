@@ -1,4 +1,5 @@
 from pathlib import Path
+from datetime import datetime, timedelta
 
 import re
 import json
@@ -206,19 +207,22 @@ def make_letter_indices_insertion():
 
 
 def make_regional_blacklists_insertion(region: str) -> str:
-    insertion = ("| Version | Expressions | Text file | Binary file | Notes |\n"
-                 "|:-------:|-------------|:---------:|:-----------:|-------|\n")
+    insertion = ("| Date and time | Expressions | Text file | Binary file | Notes |\n"
+                 "|:-------------:|-------------|:---------:|:-----------:|-------|\n")
 
-    for entry in sorted(filter(lambda e: e["region"] == region, BLACKLISTS_INFO), key=lambda e: e["version"]):
+    for entry in sorted(filter(lambda e: e["region"] == region, BLACKLISTS_INFO), key=lambda e: e["timestamp"]):
         region = entry["region"]
-        version = entry["version"]
+        timestamp = entry["timestamp"]
         count = entry["count"]
         notes = entry["notes"]
 
-        txt_file_elem = f'[View .txt](blacklists/{region}_{version}.txt)'
-        raw_file_elem = f'[Download .dat](blacklists/{region}_{version}.dat)'
+        date_and_time = datetime(year=2000, month=1, day=1) + timedelta(seconds=timestamp)
+        date_and_time_elem = date_and_time.strftime("%Y-%m-%d %H:%M:%S")
 
-        insertion += f'| {version} | {count} | {txt_file_elem} | {raw_file_elem} | {notes} |\n'
+        txt_file_elem = f'[View .txt](blacklists/{region}_{timestamp}.txt)'
+        raw_file_elem = f'[Download .dat](blacklists/{region}_{timestamp}.dat)'
+
+        insertion += f'| {date_and_time_elem} | {count} | {txt_file_elem} | {raw_file_elem} | {notes} |\n'
 
     return insertion
 
