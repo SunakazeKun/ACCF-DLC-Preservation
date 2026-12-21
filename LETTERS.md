@@ -54,7 +54,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (26) | Kapp'n model | [✔️](letters/e_26_us_kappn_model.json) | ❌ | ❌ |
 | 27 | Wii locker | [✔️](letters/e_27_us_wii_locker.json) | ❌ | ❌ |
 | 28 | Golden bed | [✔️](letters/e_28_us_golden_bed.json) | ❌ | ❌ |
-| (29) | Snowman head | ❌ | ❌ | ❌ |
+| (29) | Snowman head | [✔️](letters/e_29_us_snowman_head.json) | ❌ | ❌ |
 | (30) | Golden chair | [✔️](letters/e_30_us_golden_chair.json) | ❌ | ❌ |
 | (31) | Golden dresser | [✔️](letters/e_31_us_golden_dresser.json) | ❌ | ❌ |
 | 32 | Golden table | [✔️](letters/e_32_us_golden_table.json) | ❌ | ❌ |
