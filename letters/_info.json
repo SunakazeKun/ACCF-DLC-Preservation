@@ -103,8 +103,8 @@
     "confirmed": false,
     "languages": {
       "us": "dumped",
-      "mx": "missing",
-      "qc": "missing"
+      "mx": "dumped",
+      "qc": "dumped"
     }
   },
   {
@@ -367,8 +367,8 @@
     "confirmed": false,
     "languages": {
       "us": "dumped",
-      "mx": "missing",
-      "qc": "missing"
+      "mx": "dumped",
+      "qc": "dumped"
     }
   },
   {
@@ -709,10 +709,10 @@
     "confirmed": false,
     "languages": {
       "en": "dumped",
-      "de": "missing",
-      "it": "missing",
-      "es": "missing",
-      "fr": "missing"
+      "de": "dumped",
+      "it": "dumped",
+      "es": "dumped",
+      "fr": "dumped"
     }
   },
   {
@@ -1103,7 +1103,7 @@
       "en": "dumped",
       "de": "missing",
       "it": "missing",
-      "es": "missing",
+      "es": "dumped",
       "fr": "missing"
     }
   },

@@ -35,7 +35,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (7) | Hot dog hat | [✔️](letters/e_07_us_hot_dog_hat.json) | [🚧](letters/e_07_mx_hot_dog_hat.jpg) | ❌ |
 | (8) | Dolphin model | [🚧](letters/e_08_us_dolphin_model.jpg) | [🚧](letters/e_08_mx_dolphin_model.jpg) | ❌ |
 | (9) | Ladder shades | [🚧](letters/e_09_us_ladder_shades.jpg) | ❌ | ❌ |
-| (10) | Hopscotch floor | [✔️](letters/e_10_us_hopscotch_floor.json) | ❌ | ❌ |
+| (10) | Hopscotch floor | [✔️](letters/e_10_us_hopscotch_floor.json) | [✔️](letters/e_10_mx_hopscotch_floor.json) | [✔️](letters/e_10_qc_hopscotch_floor.json) |
 | (11) | GameCube dresser | [✔️](letters/e_11_us_gamecube_dresser.json) | ❌ | ❌ |
 | 12 | Pile of leaves | [✔️](letters/e_12_us_pile_of_leaves.json) | ❌ | ❌ |
 | 13 | Election poster | [✔️](letters/e_13_us_election_poster.json) | [✔️](letters/e_13_mx_election_poster.json) | [✔️](letters/e_13_qc_election_poster.json) |
@@ -57,7 +57,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (30) | Golden chair | [✔️](letters/e_30_us_golden_chair.json) | ❌ | ❌ |
 | (31) | Golden dresser | [✔️](letters/e_31_us_golden_dresser.json) | ❌ | ❌ |
 | 32 | Golden table | [✔️](letters/e_32_us_golden_table.json) | ❌ | ❌ |
-| (33) | Golden closet | [✔️](letters/e_33_us_golden_closet.json) | ❌ | ❌ |
+| (33) | Golden closet | [✔️](letters/e_33_us_golden_closet.json) | [✔️](letters/e_33_mx_golden_closet.json) | [✔️](letters/e_33_qc_golden_closet.json) |
 | (34) | Golden wallpaper | [✔️](letters/e_34_us_golden_wallpaper.json) | ❌ | ❌ |
 | 35 | Golden man | [✔️](letters/e_35_us_golden_man.json) | [✔️](letters/e_35_mx_golden_man.json) | [✔️](letters/e_35_qc_golden_man.json) |
 | 36 | Golden woman | [✔️](letters/e_36_us_golden_woman.json) | [✔️](letters/e_36_mx_golden_woman.json) | [✔️](letters/e_36_qc_golden_woman.json) |
@@ -91,7 +91,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (1) | Red Pikmin | [✔️](letters/p_01_en_red_pikmin.json) | ❌ | ❌ | ❌ | ❌ |
 | (2) | Shamrock hat | [✔️](letters/p_02_en_shamrock_hat.json) | ❌ | ❌ | ❌ | ❌ |
 | (3) | Nintendo DSi W | [✔️](letters/p_03_en_nintendo_dsi_w.json) | ❌ | ❌ | ❌ | ❌ |
-| (4) | Flamenco hat | [✔️](letters/p_04_en_flamenco_hat.json) | ❌ | ❌ | ❌ | ❌ |
+| (4) | Flamenco hat | [✔️](letters/p_04_en_flamenco_hat.json) | [✔️](letters/p_04_de_flamenco_hat.json) | [✔️](letters/p_04_it_flamenco_hat.json) | [✔️](letters/p_04_es_flamenco_hat.json) | [✔️](letters/p_04_fr_flamenco_hat.json) |
 | (5) | Bus model | [✔️](letters/p_05_en_bus_model.json) | ❌ | ❌ | ❌ | ❌ |
 | (6) | Green headgear | [✔️](letters/p_06_en_green_headgear.json) | ❌ | ❌ | ❌ | ❌ |
 | (7) | Sand castle | [✔️](letters/p_07_en_sand_castle.json) | ❌ | ❌ | ❌ | ❌ |
@@ -119,7 +119,7 @@ During the preservation process, a couple uncertainties have been identified:
 | (29) | Golden closet | [✔️](letters/p_29_en_golden_closet.json) | ❌ | ❌ | ❌ | ❌ |
 | 30 | Golden wallpaper | [✔️](letters/p_30_en_golden_wallpaper.json) | ❌ | ❌ | ❌ | ❌ |
 | (31) | Golden man | [✔️](letters/p_31_en_golden_man.json) | ❌ | ❌ | ❌ | ❌ |
-| 32 | Golden woman | [✔️](letters/p_32_en_golden_woman.json) | ❌ | ❌ | ❌ | ❌ |
+| 32 | Golden woman | [✔️](letters/p_32_en_golden_woman.json) | ❌ | ❌ | [✔️](letters/p_32_es_golden_woman.json) | ❌ |
 | 33 | Golden screen | [✔️](letters/p_33_en_golden_screen.json) | [✔️](letters/p_33_de_golden_screen.json) | [✔️](letters/p_33_it_golden_screen.json) | [✔️](letters/p_33_es_golden_screen.json) | [✔️](letters/p_33_fr_golden_screen.json) |
 | (34) | Golden bench | [✔️](letters/p_34_en_golden_bench.json) | [✔️](letters/p_34_de_golden_bench.json) | ❌ | ❌ | ❌ |
 | (35) | Golden clock | [✔️](letters/p_35_en_golden_clock.json) | ❌ | ❌ | ❌ | ❌ |
