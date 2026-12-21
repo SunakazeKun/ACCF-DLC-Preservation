@@ -46,9 +46,10 @@ During the preservation process, a couple uncertainties have been identified:
 | 18 | Fedora chair | [✔️](letters/e_18_us_fedora_chair.json) | ❌ | ❌ |
 | (19) | Cupid bench | [✔️](letters/e_19_us_cupid_bench.json) | ❌ | ❌ |
 | 20 | Wildflower floor | [✔️](letters/e_20_us_wildflower_floor.json) | [✔️](letters/e_20_mx_wildflower_floor.json) | [✔️](letters/e_20_qc_wildflower_floor.json) |
+| (21) | Nintendo DSi W | [✔️](letters/e_21_us_nintendo_dsi_w.json) | ❌ | ❌ |
 | (22) | Guard's helmet | [✔️](letters/e_22_us_guards_helmet.json) | [✔️](letters/e_22_mx_guards_helmet.json) | [✔️](letters/e_22_qc_guards_helmet.json) |
 | (23) | Banana split hat | [✔️](letters/e_23_us_banana_split_hat.json) | ❌ | ❌ |
-| (24) | Hopscotch floor | ❌ | ❌ | ❌ |
+| (24) | Hopscotch floor | [✔️](letters/e_24_us_hopscotch_floor.json) | ❌ | ❌ |
 | (25) | Candy | [✔️](letters/e_25_us_candy.json) | ❌ | ❌ |
 | (26) | Kapp'n model | [✔️](letters/e_26_us_kappn_model.json) | ❌ | ❌ |
 | 27 | Wii locker | [✔️](letters/e_27_us_wii_locker.json) | ❌ | ❌ |

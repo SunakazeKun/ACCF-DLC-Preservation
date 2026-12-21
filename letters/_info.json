@@ -228,6 +228,18 @@
     }
   },
   {
+    "label": "nintendo_dsi_w",
+    "description": "Nintendo DSi W",
+    "region": "e",
+    "index": 21,
+    "confirmed": false,
+    "languages": {
+      "us": "dumped",
+      "mx": "missing",
+      "qc": "missing"
+    }
+  },
+  {
     "label": "guards_helmet",
     "description": "Guard's helmet",
     "region": "e",
@@ -258,7 +270,7 @@
     "index": 24,
     "confirmed": false,
     "languages": {
-      "us": "missing",
+      "us": "dumped",
       "mx": "missing",
       "qc": "missing"
     }

@@ -20,7 +20,7 @@ preservation effort. Huge thanks in advance!**
 |----------|:--------:|:----------:|
 | Items | 94/94 | 100.00% |
 | Designs | 20/22 | 90.91% |
-| Letters | 217/528 | 41.10% |
+| Letters | 219/531 | 41.24% |
 <!-- end_simple_stats -->
 
 - [Letters](LETTERS.md): All letters received from Nintendo and their preservation status.

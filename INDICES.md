@@ -39,7 +39,7 @@ and marked in parentheses.
 | 18 | Fedora chair | (Pavé clock) | (Emperor's cap) | (Golden table) |
 | 19 | (Cupid bench) | Egg TV | (Blossom lantern) | (Golden closet) |
 | 20 | Wildflower floor | (Gracie dresser) | (Kintaro wig) | (Golden wallpaper) |
-| 21 |  | (Sweets player) | (Tsunokakushi) | (Golden man) |
+| 21 | (Nintendo DSi W) | (Sweets player) | (Tsunokakushi) | (Golden man) |
 | 22 | (Guard's helmet) | (Mushroom rack) | (Cucumber horse) | Golden woman |
 | 23 | (Banana split hat) | (Snowman vanity) | (Sporty wall) | (Golden screen) |
 | 24 | (Hopscotch floor) | (Jingle TV) | (Sporty floor) | (Golden bench) |
