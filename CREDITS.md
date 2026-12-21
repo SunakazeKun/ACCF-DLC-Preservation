@@ -21,6 +21,7 @@ individuals helped in making these restorations possible.
 - Piers
 - PlutosSpirit
 - rctgamer3
+- rexthemage
 - St4tch
 - Totavier
 - Vile
