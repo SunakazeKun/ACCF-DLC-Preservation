@@ -107,7 +107,7 @@ def try_extract_dlc_letter_to_file(save_data: bytes | bytearray, out_folder: Pat
     dump = unpack_letter(save_data, SAVE_OFFSET_DLC_LETTER + 0x04)
 
     if dump is None:
-        raise ValueError("DLC letter data is incomplete!")
+        return False
 
     dump["index"] = index
 
